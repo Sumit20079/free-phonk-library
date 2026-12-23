@@ -1,5 +1,37 @@
 [
   {
+    "title": "CORA 135",
+    "artist": "209 SINS",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "length": "02:38",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/https209sins.bandcamp.comtrack135",
+    "file": "tracks/cc-by/209-sins-cora-135.mp3",
+    "sha256": "ead21d71212ec0e143d4886d4f9c0c64ebc591c5edd10222a29a30f3d1fe56cd",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"CORA 135\" by 209 SINS\nhttps://archive.org/details/https209sins.bandcamp.comtrack135\nLicensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+    "notes": "",
+    "group": "hosted"
+  },
+  {
+    "title": "KILLA KRUSHER!",
+    "artist": "hary_",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "length": "02:09",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/musicas_3746389a6a860b3602648b49a7a6",
+    "file": "tracks/cc-by/hary-killa-krusher.mp3",
+    "sha256": "ce7ba5688c8591f249e13ca8f7c6455339988aada98233a11dcf1f9b13ec20c5",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"KILLA KRUSHER!\" by hary_\nhttps://archive.org/details/musicas_3746389a6a860b3602648b49a7a6\nLicensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+    "notes": "Also on Spotify and Apple Music, so a Content ID claim is possible.",
+    "group": "hosted"
+  },
+  {
     "title": "slow toxin (red-eyed beast)",
     "artist": "katarina_rose",
     "license": "CC BY 3.0",
@@ -12,7 +44,88 @@
     "bpm": null,
     "moods": [],
     "credit": "\"slow toxin (red-eyed beast)\" by katarina_rose\nhttps://ccmixter.org/files/katarina_rose/65540\nLicensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/\nBased on \"Red Eyed Beast\" by Skye Jordan, CC BY 3.0: https://ccmixter.org/files/SkyeJordan/64884",
-    "notes": "Has vocals."
+    "notes": "Has vocals.",
+    "group": "hosted"
+  },
+  {
+    "title": "GamezzZ In Our BrainzzZ",
+    "artist": "KilljoyaTravesty",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "length": "05:18",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/killjoya-travesty-gamezz-z-in-our-brainzz-z-prod.-killjoya-travesty",
+    "file": "tracks/cc-by/killjoyatravesty-gamezzz-in-our-brainzzz.mp3",
+    "sha256": "0292bfdce3ad2fd16cd5baf644954f81ca8b2e6a96aea253a8cd10f7e2d9bebd",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"GamezzZ In Our BrainzzZ\" by KilljoyaTravesty\nhttps://archive.org/details/killjoya-travesty-gamezz-z-in-our-brainzz-z-prod.-killjoya-travesty\nLicensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+    "notes": "Horrorcore rap vocals, likely explicit.",
+    "group": "hosted"
+  },
+  {
+    "title": "Unseen",
+    "artist": "KilljoyaTravesty",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "length": "01:01",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/killjoya-travsty-unseen-prod-.-killjoya-travsty",
+    "file": "tracks/cc-by/killjoyatravesty-unseen.mp3",
+    "sha256": "3f944e2a8ca543e91b1337b7c1557c482ba10541d970fd555b78b525d5cd0407",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Unseen\" by KilljoyaTravesty\nhttps://archive.org/details/killjoya-travsty-unseen-prod-.-killjoya-travsty\nLicensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+    "notes": "Horrorcore rap vocals, likely explicit.",
+    "group": "hosted"
+  },
+  {
+    "title": "newphonk",
+    "artist": "M0ky",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "length": "02:05",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/newphonk",
+    "file": "tracks/cc-by/m0ky-newphonk.mp3",
+    "sha256": "2750091dae834fc7597b7c291d81c4e3520267fc06cc58cb897a3cf0c7546395",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"newphonk\" by M0ky\nhttps://archive.org/details/newphonk\nLicensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+    "notes": "",
+    "group": "hosted"
+  },
+  {
+    "title": "phonktheree",
+    "artist": "M0ky",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "length": "02:36",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/phonktheree",
+    "file": "tracks/cc-by/m0ky-phonktheree.mp3",
+    "sha256": "de768982d629740777b2eff01d81d6cdf697855bf762b56de8271ff71d11c178",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"phonktheree\" by M0ky\nhttps://archive.org/details/phonktheree\nLicensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+    "notes": "",
+    "group": "hosted"
+  },
+  {
+    "title": "Phönk",
+    "artist": "M0ky",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "length": "02:32",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/phonk_202404",
+    "file": "tracks/cc-by/m0ky-phonk.mp3",
+    "sha256": "910198a977eea49a047bcb7c92a3d1df1f91e92ecdde58475c7de119f6f26040",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Phönk\" by M0ky\nhttps://archive.org/details/phonk_202404\nLicensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+    "notes": "",
+    "group": "hosted"
   },
   {
     "title": "This Is Phonk",
@@ -27,7 +140,8 @@
     "bpm": null,
     "moods": [],
     "credit": "\"This Is Phonk\" by MKHLSDRV\nhttps://archive.org/details/jamendo-477813\nLicensed under CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "hosted"
   },
   {
     "title": "808s & Cognac",
@@ -42,7 +156,8 @@
     "bpm": null,
     "moods": [],
     "credit": "\"808s & Cognac\" by Moonwalk\nhttps://archive.org/details/jamendo-525523\nLicensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "hosted"
   },
   {
     "title": "Dirty Drums",
@@ -57,7 +172,8 @@
     "bpm": null,
     "moods": [],
     "credit": "\"Dirty Drums\" by Moonwalk\nhttps://archive.org/details/jamendo-525527\nLicensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "hosted"
   },
   {
     "title": "Grillz & Gold",
@@ -72,7 +188,8 @@
     "bpm": null,
     "moods": [],
     "credit": "\"Grillz & Gold\" by Moonwalk\nhttps://archive.org/details/jamendo-525522\nLicensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "hosted"
   },
   {
     "title": "Hazy Highways",
@@ -87,7 +204,8 @@
     "bpm": null,
     "moods": [],
     "credit": "\"Hazy Highways\" by Moonwalk\nhttps://archive.org/details/jamendo-525525\nLicensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "hosted"
   },
   {
     "title": "Leanin' & Meanin'",
@@ -102,7 +220,8 @@
     "bpm": null,
     "moods": [],
     "credit": "\"Leanin' & Meanin'\" by Moonwalk\nhttps://archive.org/details/jamendo-525526\nLicensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "hosted"
   },
   {
     "title": "Low & Slow",
@@ -117,7 +236,8 @@
     "bpm": null,
     "moods": [],
     "credit": "\"Low & Slow\" by Moonwalk\nhttps://archive.org/details/jamendo-525521\nLicensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "hosted"
   },
   {
     "title": "Tokio Drift",
@@ -132,7 +252,72 @@
     "bpm": null,
     "moods": [],
     "credit": "\"Tokio Drift\" by Moonwalk\nhttps://archive.org/details/jamendo-525524\nLicensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "hosted"
+  },
+  {
+    "title": "43 MP 5",
+    "artist": "n0cta",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "length": "03:12",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/43-mp-5",
+    "file": "tracks/cc0/n0cta-43-mp-5.mp3",
+    "sha256": "d90a363d43420ae1444c99994a6dcb4d814b22d2bf8b9278d6a1de44a4944ab9",
+    "bpm": null,
+    "moods": [],
+    "credit": "",
+    "notes": "",
+    "group": "hosted"
+  },
+  {
+    "title": "Break Master",
+    "artist": "PHILePHIL",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "03:07",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/break-master",
+    "file": "tracks/cc-by-sa/philephil-break-master.mp3",
+    "sha256": "87d761105758967255c21ff2a2004fda68a44f2004ba336f78646b10a331b900",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Break Master\" by PHILePHIL\nhttps://archive.org/details/break-master\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "",
+    "group": "hosted"
+  },
+  {
+    "title": "Murder Notes",
+    "artist": "Pro Melody",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "length": "01:42",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/murder-notes",
+    "file": "tracks/cc-by/pro-melody-murder-notes.mp3",
+    "sha256": "28d7b2c052028a505077fce7db82df31eb1007f9d531e72028ce21f7cc89f128",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Murder Notes\" by Pro Melody\nhttps://archive.org/details/murder-notes\nLicensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+    "notes": "",
+    "group": "hosted"
+  },
+  {
+    "title": "A Symphony Of Deception",
+    "artist": "Reborn Rulz",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "length": "03:54",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/a-symphony-of-deception",
+    "file": "tracks/cc-by/reborn-rulz-a-symphony-of-deception.mp3",
+    "sha256": "7e632ef9c837693287618c3dd44f10402cdc20eec05958334c80c34707d29db2",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"A Symphony Of Deception\" by Reborn Rulz\nhttps://archive.org/details/a-symphony-of-deception\nLicensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+    "notes": "",
+    "group": "hosted"
   },
   {
     "title": "Between the Masks and the Silence",
@@ -147,7 +332,8 @@
     "bpm": null,
     "moods": [],
     "credit": "\"Between the Masks and the Silence\" by Skye Jordan\nhttps://ccmixter.org/files/SkyeJordan/68891\nLicensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
-    "notes": ""
+    "notes": "",
+    "group": "hosted"
   },
   {
     "title": "Binding Curse",
@@ -162,7 +348,8 @@
     "bpm": null,
     "moods": [],
     "credit": "\"Binding Curse\" by Skye Jordan\nhttps://ccmixter.org/files/SkyeJordan/68879\nLicensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/\nContains \"2024 07 03 bouzouki 02\" by Morusque, CC BY 4.0: https://ccmixter.org/files/Nurykabe/68594",
-    "notes": ""
+    "notes": "",
+    "group": "hosted"
   },
   {
     "title": "I'm Not Afraid With Lucifer's Whispers",
@@ -177,7 +364,8 @@
     "bpm": null,
     "moods": [],
     "credit": "\"I'm Not Afraid With Lucifer's Whispers\" by Skye Jordan\nhttps://ccmixter.org/files/SkyeJordan/68354\nLicensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
-    "notes": ""
+    "notes": "",
+    "group": "hosted"
   },
   {
     "title": "Red Eyed Beast",
@@ -192,7 +380,8 @@
     "bpm": null,
     "moods": [],
     "credit": "\"Red Eyed Beast\" by Skye Jordan\nhttps://ccmixter.org/files/SkyeJordan/64884\nLicensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
-    "notes": "The artist planned a Spotify release, so a Content ID claim is possible."
+    "notes": "The artist planned a Spotify release, so a Content ID claim is possible.",
+    "group": "hosted"
   },
   {
     "title": "Santa's Fright Night",
@@ -207,7 +396,8 @@
     "bpm": null,
     "moods": [],
     "credit": "\"Santa's Fright Night\" by Skye Jordan\nhttps://ccmixter.org/files/SkyeJordan/65788\nLicensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "hosted"
   },
   {
     "title": "Shadows in the Noise",
@@ -222,7 +412,8 @@
     "bpm": null,
     "moods": [],
     "credit": "\"Shadows in the Noise\" by Skye Jordan\nhttps://ccmixter.org/files/SkyeJordan/69116\nLicensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
-    "notes": ""
+    "notes": "",
+    "group": "hosted"
   },
   {
     "title": "South Side Jingle Bells",
@@ -237,7 +428,1192 @@
     "bpm": null,
     "moods": [],
     "credit": "\"South Side Jingle Bells\" by Skye Jordan\nhttps://ccmixter.org/files/SkyeJordan/69196\nLicensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
-    "notes": ""
+    "notes": "",
+    "group": "hosted"
+  },
+  {
+    "title": "$AUCED UP",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:02",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-sauced-up.mp3",
+    "sha256": "45bfd92b8b331b8b3f3937c6d6106da9cc359c7c7440fc709d559fe779424147",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"$AUCED UP\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the Singles set.",
+    "group": "hosted"
+  },
+  {
+    "title": "$IN FOR ME",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "01:47",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-sin-for-me.mp3",
+    "sha256": "70f0ac22a2094ab211205c0bd3c8bbea92a02ea69324369dddf1c21623861892",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"$IN FOR ME\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the Singles set.",
+    "group": "hosted"
+  },
+  {
+    "title": "21 NIGHTS",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "03:03",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-21-nights.mp3",
+    "sha256": "729184f8ab411f9878830ef78af3ce9c0856b57fe6a94ce0f6ab64a9cd3c686b",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"21 NIGHTS\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the X set.",
+    "group": "hosted"
+  },
+  {
+    "title": "4.20 AM",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:18",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-4-20-am.mp3",
+    "sha256": "5fb00070ee10f7fe4f69f3721c084d14788d6033c4342123ece58cd64e1c8ea7",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"4.20 AM\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the X set.",
+    "group": "hosted"
+  },
+  {
+    "title": "666 blunt$",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "03:46",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-666-blunts.mp3",
+    "sha256": "7c656120695658eff0307c3081a2368fdb44a2c664fa0b3b442f2e85fbeeda81",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"666 blunt$\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the MISFIT set.",
+    "group": "hosted"
+  },
+  {
+    "title": "Babylon Master",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:21",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-babylon-master.mp3",
+    "sha256": "6a55395a5a047fdc8e10ce9b5535fd5a3b4bdd65947bd95952614d22e9733a8f",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Babylon Master\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the GBAG YA GOD set.",
+    "group": "hosted"
+  },
+  {
+    "title": "BAD HOES MIX V2",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "01:22",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-bad-hoes-mix-v2.mp3",
+    "sha256": "af9a143423c8e9497a3047f77cdaa82bdfeec6fd450252ab889fa9038b8e1cbb",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"BAD HOES MIX V2\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the GBAG YA GOD set.",
+    "group": "hosted"
+  },
+  {
+    "title": "C'MON PLAYA",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:58",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-cmon-playa.mp3",
+    "sha256": "11e3bdb12edbdb80026ae2f69d8ee24d7d13bd4584d39a9776f63aff866c6113",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"C'MON PLAYA\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the SEMI-AUTO set.",
+    "group": "hosted"
+  },
+  {
+    "title": "Death To My Desires",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "01:45",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-death-to-my-desires.mp3",
+    "sha256": "5e32fa742cca6417136ef7c0cdf9ef61a96007627a32e09b60cf460c832af66d",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Death To My Desires\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the MISFIT set.",
+    "group": "hosted"
+  },
+  {
+    "title": "DreamWalk",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:24",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-dreamwalk.mp3",
+    "sha256": "936fca1aef3e24f81e710194f03ea42649f8c5ec42d67bd4e8a6cbc1cf3e7c8d",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"DreamWalk\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the MISFIT set.",
+    "group": "hosted"
+  },
+  {
+    "title": "DYI",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "01:33",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-dyi.mp3",
+    "sha256": "069b9b834bd40a8468d399c50c40c50cbe90be05a403b7051ae554284b755693",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"DYI\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the X set.",
+    "group": "hosted"
+  },
+  {
+    "title": "Ego",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:30",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-ego.mp3",
+    "sha256": "1cdcaed00fcea601a503cf177cae393990b7b6775d0ed9d1d0f763a28e1a0faf",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Ego\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the MISFIT set.",
+    "group": "hosted"
+  },
+  {
+    "title": "FATE",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "01:18",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-fate.mp3",
+    "sha256": "cd9ca075f06951f73e4a52c832e2a738999bfc45960d1cfc028d15d6a2d5f765",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"FATE\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the X set.",
+    "group": "hosted"
+  },
+  {
+    "title": "GRACE",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "03:10",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-grace.mp3",
+    "sha256": "7dbf72cc9846d1a187d13811ebcfcb0adcf3e2e3fe7938f21e1a53aa844734ae",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"GRACE\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the X set.",
+    "group": "hosted"
+  },
+  {
+    "title": "High As Fuck",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "01:48",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-high-as-fuck.mp3",
+    "sha256": "82732f0a98d9e216e8e049021e534ee7c91365d8013755926db7e2dbc6ae0cb5",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"High As Fuck\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the MISFIT set.",
+    "group": "hosted"
+  },
+  {
+    "title": "JUNGLE",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "01:52",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-jungle.mp3",
+    "sha256": "5e6f8b418489a7ed6f3f4df997b7e62ade193e2b65bc224b5c7fc34483a43b61",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"JUNGLE\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the Singles set.",
+    "group": "hosted"
+  },
+  {
+    "title": "li!l (Mxdz x YIOKKI)",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "01:15",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-li-l-master-mxdz-x-yiokki.mp3",
+    "sha256": "834085f191c5774a484da22ba1c5d790f2b1fa2fc60ee9734bd5b83e3833d0bd",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"li!l (Mxdz x YIOKKI)\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the Singles set.",
+    "group": "hosted"
+  },
+  {
+    "title": "Living to die, dying to live",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:08",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-living-to-die-dying-to-live.mp3",
+    "sha256": "fdc9689c7fbb3f906bebaa22a5201db64a5707269b94ac53f6834ec4db3782c9",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Living to die, dying to live\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the MISFIT set.",
+    "group": "hosted"
+  },
+  {
+    "title": "LO$T",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "00:57",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-lost.mp3",
+    "sha256": "7c2c5e1cca49c48069e25e861a901047d05bb273f4e04df88e62f1c67a8dfa36",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"LO$T\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the GBAG YA GOD set.",
+    "group": "hosted"
+  },
+  {
+    "title": "Love Hurts",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:51",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-love-hurts.mp3",
+    "sha256": "25ec72b7ac80393560ddce01d8716279c1377f72afa8cb3c6ba93956dbedda05",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Love Hurts\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the MISFIT set.",
+    "group": "hosted"
+  },
+  {
+    "title": "LUNACY",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "01:39",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-lunacy.mp3",
+    "sha256": "893db16636b065c124562bf650a8e91361ef6a9a049d57e169a727814efefd5b",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"LUNACY\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the GBAG YA GOD set.",
+    "group": "hosted"
+  },
+  {
+    "title": "MELODIC SECOND PREMIX",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:08",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-melodic-second-premix.mp3",
+    "sha256": "d65da19fc7d7b7c62397852a776c08470ed848ec954a506e714360b7e6c9ec3c",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"MELODIC SECOND PREMIX\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the Singles set.",
+    "group": "hosted"
+  },
+  {
+    "title": "MIDNIGHT 2",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:08",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-midnight-2.mp3",
+    "sha256": "67f71c766fe265eaa7defe99079aadd25cf54526ceb69cb9acf20e194020222c",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"MIDNIGHT 2\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the X set.",
+    "group": "hosted"
+  },
+  {
+    "title": "Misfit",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "01:38",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-misfit.mp3",
+    "sha256": "56cbdb5c64c24d2fed98c5673a53f0159a9ed677ede17f9dd81efa55f76ec879",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Misfit\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the MISFIT set.",
+    "group": "hosted"
+  },
+  {
+    "title": "Miyako Akumar",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:50",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-miyako-akumar.mp3",
+    "sha256": "a930f83be681a0848a9981cfeff2af91d82f147bdb75ebd97b9ac6d1cc9d0f1c",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Miyako Akumar\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the MISFIT set.",
+    "group": "hosted"
+  },
+  {
+    "title": "MOSTIFF 2",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "01:17",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-mostiff-2.mp3",
+    "sha256": "46572dc70032bdd8eb76fb71952a4b23b68b8587b6209da7948028494daac7fc",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"MOSTIFF 2\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the X set.",
+    "group": "hosted"
+  },
+  {
+    "title": "My Hollow Heart is stained By My Sins",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "04:48",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-my-hollow-heart-is-stained-by-my-sins.mp3",
+    "sha256": "63e7ed7133e982385476426ca241c9f04051b2ce61528166ed16cd262c4b1e33",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"My Hollow Heart is stained By My Sins\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the MISFIT set.",
+    "group": "hosted"
+  },
+  {
+    "title": "MY WORLD",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:33",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-my-world.mp3",
+    "sha256": "b0856eb4b07fa44e3ad8d192901278a32b15408ba74f738c6a72d6f38c9ae1ba",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"MY WORLD\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the GBAG YA GOD set.",
+    "group": "hosted"
+  },
+  {
+    "title": "NIGHTS",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:35",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-nights.mp3",
+    "sha256": "a36a343cc2367324a41e5bc4563f9c337e9a68c6b4f9aa49c16b62e181e8cbe8",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"NIGHTS\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the X set.",
+    "group": "hosted"
+  },
+  {
+    "title": "Ohh Lord Master",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "04:13",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-ohh-lord-master.mp3",
+    "sha256": "ad33e2bfc29030da0323d0e2faab23453043eec6150dd4a902d47f2e19025f52",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Ohh Lord Master\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the SEMI-AUTO set.",
+    "group": "hosted"
+  },
+  {
+    "title": "PHONK SERIES 4",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "03:22",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-phonk-series-4.mp3",
+    "sha256": "a5a74273d01f5826ab1540629a8e26ffe665525e6757ff34517d520173ea5ed3",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"PHONK SERIES 4\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the SEMI-AUTO set.",
+    "group": "hosted"
+  },
+  {
+    "title": "PRO MODE",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "01:39",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-pro-mode.mp3",
+    "sha256": "3e7f99e9b7b777864b722a542d75436f820f7050ac1e16b5ad9130a3e9a53861",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"PRO MODE\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the X set.",
+    "group": "hosted"
+  },
+  {
+    "title": "Run It",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:19",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-run-it.mp3",
+    "sha256": "6ef81dc46b23aa67c8aac1d5e0f4843710409da81d6fa69bfbfee4edf685d7ef",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Run It\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the MISFIT set.",
+    "group": "hosted"
+  },
+  {
+    "title": "SKRRT",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:31",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-skrrt.mp3",
+    "sha256": "f230d94feafb496dff760e0c532e2938f0a40f053770cfb626c235d245df6118",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"SKRRT\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the Singles set.",
+    "group": "hosted"
+  },
+  {
+    "title": "sky",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "01:12",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-sky.mp3",
+    "sha256": "2445f5cd5317c31ba226e3251efbf1a54cf229f83e625b7debde97e7a332b6f5",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"sky\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the X set.",
+    "group": "hosted"
+  },
+  {
+    "title": "Sounds of the Silent black widow",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "03:37",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-sounds-of-the-silent-black-widow.mp3",
+    "sha256": "e330a81898cac333322e20bfcf08985ce1e1353d354f22cdd0e6db8ed64e1f47",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Sounds of the Silent black widow\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the MISFIT set.",
+    "group": "hosted"
+  },
+  {
+    "title": "Stoned, Above The clouds",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "03:27",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-stoned-above-the-clouds.mp3",
+    "sha256": "160641accdf3756f4cfd2ced9845b8c08a85fb7fa9c80a1aaf6c6bd7134c5ee2",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Stoned, Above The clouds\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the MISFIT set.",
+    "group": "hosted"
+  },
+  {
+    "title": "SWIRL",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "03:37",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-swirl.mp3",
+    "sha256": "be5bd42e8358ab7fb600490765bd9de7a17451133bd4deb6510e6bd69a73753c",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"SWIRL\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the SEMI-AUTO set.",
+    "group": "hosted"
+  },
+  {
+    "title": "SWITCHIN UP",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:13",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-switchin-up.mp3",
+    "sha256": "e4408224670f0ff0f087dcfcfe70ed19a10b8dd3a33e89df0ac1e6e9cf468975",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"SWITCHIN UP\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the GBAG YA GOD set.",
+    "group": "hosted"
+  },
+  {
+    "title": "The Last Fragment of My Soul",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:00",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-the-last-fragment-of-my-soul.mp3",
+    "sha256": "074ad337bd4ca5945f1c75aaf44a16d57b791d75f38d81ff1e39a9d842422c6c",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"The Last Fragment of My Soul\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the MISFIT set.",
+    "group": "hosted"
+  },
+  {
+    "title": "trap 3",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:20",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-trap-3.mp3",
+    "sha256": "706325eb19cb981c7d8ba0262a7e7439afa979b28a32ad8ebc8ef2504cbcc7a4",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"trap 3\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the Singles set.",
+    "group": "hosted"
+  },
+  {
+    "title": "UZI",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:05",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-uzi.mp3",
+    "sha256": "6fceaa8f79100ccbcd1339dbf13aa195def01c9d58782db67f86b048675b0541",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"UZI\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the Singles set.",
+    "group": "hosted"
+  },
+  {
+    "title": "Visions from The Tunnel",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "04:37",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-visions-from-the-tunnel.mp3",
+    "sha256": "13b979eaae834faeddc96f2d046f0972cb9c71e2851ff64426f66fb0189b0b93",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Visions from The Tunnel\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the MISFIT set.",
+    "group": "hosted"
+  },
+  {
+    "title": "X SQUAD",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:35",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-x-squad.mp3",
+    "sha256": "d4749e79fb32cae0af5d8af92fbdc8fc863983174e885295871a4cf459ebebed",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"X SQUAD\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the X set.",
+    "group": "hosted"
+  },
+  {
+    "title": "YOURBXTCHSAYSIGOHARD",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "01:02",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-yourbxtchsaysigohard.mp3",
+    "sha256": "1f2e7ed940547d8611481a367a231ed1a18583bde0d3ac41b365934f5f08c739",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"YOURBXTCHSAYSIGOHARD\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the X set.",
+    "group": "hosted"
+  },
+  {
+    "title": "Yung Lord From The City of Horrors",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "05:22",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-yung-lord-from-the-city-of-horrors.mp3",
+    "sha256": "7156628fe1b5943ec01bbf68b4fb5c8eee43ebdafb2936dbc9a06db9f6841ae6",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Yung Lord From The City of Horrors\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the MISFIT set.",
+    "group": "hosted"
+  },
+  {
+    "title": "Yung Yiokkiiiiiiii",
+    "artist": "Yiokki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:22",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/neon-haze-album-cover",
+    "file": "tracks/cc-by-sa/yiokki-yung-yiokkiiiiiiii.mp3",
+    "sha256": "4f5b78503fa092f95e596e30e43f73e511964f3019feb5cf10d9e1d1cd5db4aa",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Yung Yiokkiiiiiiii\" by Yiokki\nhttps://archive.org/details/neon-haze-album-cover\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "From the SEMI-AUTO set.",
+    "group": "hosted"
+  },
+  {
+    "title": "AMNESIAC DRIVER",
+    "artist": "YUNGSEPPUKUMANE x STXNCXBOY",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "04:18",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/amnesiac-driver",
+    "file": "tracks/cc-by-sa/yungseppukumane-x-stxncxboy-amnesiac-driver.mp3",
+    "sha256": "01994b2d2b41686955d56173bbdfff1971a63ca856b60d3eeaf53a8f4fa22d19",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"AMNESIAC DRIVER\" by YUNGSEPPUKUMANE x STXNCXBOY\nhttps://archive.org/details/amnesiac-driver\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "",
+    "group": "hosted"
+  },
+  {
+    "title": "CRUISE WHILE MEETING",
+    "artist": "YUNGSEPPUKUMANE x STXNCXBOY",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "03:26",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/amnesiac-driver",
+    "file": "tracks/cc-by-sa/yungseppukumane-x-stxncxboy-cruise-while-meeting.mp3",
+    "sha256": "6968c7e8e1485d447d22afc685a6ae64264cb4b85091f555c30d11999c7a76c1",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"CRUISE WHILE MEETING\" by YUNGSEPPUKUMANE x STXNCXBOY\nhttps://archive.org/details/amnesiac-driver\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "",
+    "group": "hosted"
+  },
+  {
+    "title": "DEATH OF CRUISER",
+    "artist": "YUNGSEPPUKUMANE x STXNCXBOY",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "00:38",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/amnesiac-driver",
+    "file": "tracks/cc-by-sa/yungseppukumane-x-stxncxboy-death-of-cruiser.mp3",
+    "sha256": "d9f6ff9536ddf1197d82619056dbdc813d51ef4e9468105086bbf85cebadb147",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"DEATH OF CRUISER\" by YUNGSEPPUKUMANE x STXNCXBOY\nhttps://archive.org/details/amnesiac-driver\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "",
+    "group": "hosted"
+  },
+  {
+    "title": "DEVIL’S CRUEL VENGEANCE",
+    "artist": "YUNGSEPPUKUMANE x STXNCXBOY",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "03:37",
+    "source": "archive.org, artist upload",
+    "page": "https://archive.org/details/amnesiac-driver",
+    "file": "tracks/cc-by-sa/yungseppukumane-x-stxncxboy-devils-cruel-vengeance.mp3",
+    "sha256": "1906ec9a48c8226ab767900f82416e8eaf3b526e3bc0f3b2c2d60f9ef1f3e1bf",
+    "bpm": null,
+    "moods": [],
+    "credit": "\"DEVIL’S CRUEL VENGEANCE\" by YUNGSEPPUKUMANE x STXNCXBOY\nhttps://archive.org/details/amnesiac-driver\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "",
+    "group": "hosted"
+  },
+  {
+    "title": "t4k3 d0p3",
+    "artist": "DJ HU15051",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "length": "02:22",
+    "source": "Free Music Archive",
+    "page": "https://freemusicarchive.org/music/dj-hu15051/free-phonk/dj-hu15051-t4k3-d0p3/",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "\"t4k3 d0p3\" by DJ HU15051\nhttps://freemusicarchive.org/music/dj-hu15051/free-phonk/dj-hu15051-t4k3-d0p3/\nLicensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+    "notes": "",
+    "group": "fma"
+  },
+  {
+    "title": "phonk",
+    "artist": "DJ Plasmastick",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "",
+    "source": "Free Music Archive",
+    "page": "https://freemusicarchive.org/music/dj-plasmastick/single/phonk/",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "\"phonk\" by DJ Plasmastick\nhttps://freemusicarchive.org/music/dj-plasmastick/single/phonk/\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "",
+    "group": "fma"
+  },
+  {
+    "title": "PHONK NIGHT",
+    "artist": "DJ Plasmastick",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "",
+    "source": "Free Music Archive",
+    "page": "https://freemusicarchive.org/music/dj-plasmastick/single/phonk-night/",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "\"PHONK NIGHT\" by DJ Plasmastick\nhttps://freemusicarchive.org/music/dj-plasmastick/single/phonk-night/\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "",
+    "group": "fma"
+  },
+  {
+    "title": "PIANOSTYLE PHONK!",
+    "artist": "DJ Plasmastick",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "",
+    "source": "Free Music Archive",
+    "page": "https://freemusicarchive.org/music/dj-plasmastick/single/plasmastick-pianostyle-phonkmp3/",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "\"PIANOSTYLE PHONK!\" by DJ Plasmastick\nhttps://freemusicarchive.org/music/dj-plasmastick/single/plasmastick-pianostyle-phonkmp3/\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "",
+    "group": "fma"
+  },
+  {
+    "title": "ONLY HUMAN",
+    "artist": "HoliznaCC0",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "length": "03:55",
+    "source": "Free Music Archive",
+    "page": "https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/only-human/",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "",
+    "notes": "",
+    "group": "fma"
+  },
+  {
+    "title": "Pantheon",
+    "artist": "HoliznaCC0",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "length": "03:12",
+    "source": "Free Music Archive",
+    "page": "https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/pantheon/",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "",
+    "notes": "",
+    "group": "fma"
+  },
+  {
+    "title": "Phonk ish",
+    "artist": "HoliznaCC0",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "length": "02:25",
+    "source": "Free Music Archive",
+    "page": "https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/phonk-ish/",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "",
+    "notes": "",
+    "group": "fma"
+  },
+  {
+    "title": "Phonk Remix",
+    "artist": "HoliznaCC0",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "length": "02:49",
+    "source": "Free Music Archive",
+    "page": "https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/phonk-remix/",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "",
+    "notes": "",
+    "group": "fma"
+  },
+  {
+    "title": "Re Adusjtment",
+    "artist": "HoliznaCC0",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "length": "04:02",
+    "source": "Free Music Archive",
+    "page": "https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/re-adusjtment/",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "",
+    "notes": "",
+    "group": "fma"
+  },
+  {
+    "title": "Phonk Time",
+    "artist": "Play House",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "length": "",
+    "source": "Free Music Archive",
+    "page": "https://freemusicarchive.org/music/play-house/single/phonk-time/",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "",
+    "notes": "The same track title is on Jamendo under a non-commercial, no-derivatives licence. The CC0 offer is the one on the linked page.",
+    "group": "fma"
+  },
+  {
+    "title": "Nightmare (Atmospheric Hip-Hop-Phonk)",
+    "artist": "Alexi Action",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "length": "02:37",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Alexi_Action_-_Nightmare_%28Atmospheric_Hip-Hop-Phonk%29.ogg",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Nightmare (Atmospheric Hip-Hop-Phonk)\" by Alexi Action\nhttps://commons.wikimedia.org/wiki/File:Alexi_Action_-_Nightmare_%28Atmospheric_Hip-Hop-Phonk%29.ogg\nLicensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+    "notes": "Commons has not reviewed this licence yet. Check the source link on the page before a big project.",
+    "group": "commons"
+  },
+  {
+    "title": "Passion (Atmosphere Phonk)",
+    "artist": "Alexi Action",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "length": "02:52",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Alexi_Action_-_Passion_%28Atmosphere_Phonk%29.opus",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Passion (Atmosphere Phonk)\" by Alexi Action\nhttps://commons.wikimedia.org/wiki/File:Alexi_Action_-_Passion_%28Atmosphere_Phonk%29.opus\nLicensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+    "notes": "Commons has not reviewed this licence yet. Check the source link on the page before a big project.",
+    "group": "commons"
+  },
+  {
+    "title": "Negative (Phonk House)",
+    "artist": "Alexi Action, Dedpled",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "length": "02:16",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Alexi_Action%2C_Dedpled_-_Negative_%28Phonk_House%29.opus",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Negative (Phonk House)\" by Alexi Action, Dedpled\nhttps://commons.wikimedia.org/wiki/File:Alexi_Action%2C_Dedpled_-_Negative_%28Phonk_House%29.opus\nLicensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+    "notes": "Commons has not reviewed this licence yet. Check the source link on the page before a big project.",
+    "group": "commons"
+  },
+  {
+    "title": "gruwpad zrobił phonka",
+    "artist": "Azoniasty 220",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "02:37",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:W_ko%C5%84cu_si%C4%99_uda%C5%82o%21_gruwpad_zrobi%C5%82_phonka%21.wav",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "\"gruwpad zrobił phonka\" by Azoniasty 220\nhttps://commons.wikimedia.org/wiki/File:W_ko%C5%84cu_si%C4%99_uda%C5%82o%21_gruwpad_zrobi%C5%82_phonka%21.wav\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "Uploaded by its maker.",
+    "group": "commons"
+  },
+  {
+    "title": "night aesthetics",
+    "artist": "C152",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "length": "02:42",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:C152_-_night_aesthetics.opus",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "\"night aesthetics\" by C152\nhttps://commons.wikimedia.org/wiki/File:C152_-_night_aesthetics.opus\nLicensed under CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/",
+    "notes": "Commons has not reviewed this licence yet. Check the source link on the page before a big project.",
+    "group": "commons"
+  },
+  {
+    "title": "Mete Brasa (Brazilian Funk)",
+    "artist": "Emerel Gray, Alexi Action",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "length": "02:03",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Emerel_Gray%2C_Alexi_Action_-_Mete_Brasa_%28Brazilian_Funk%29.opus",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Mete Brasa (Brazilian Funk)\" by Emerel Gray, Alexi Action\nhttps://commons.wikimedia.org/wiki/File:Emerel_Gray%2C_Alexi_Action_-_Mete_Brasa_%28Brazilian_Funk%29.opus\nLicensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+    "notes": "Commons has not reviewed this licence yet. Check the source link on the page before a big project.",
+    "group": "commons"
+  },
+  {
+    "title": "Kick Me",
+    "artist": "Infraction, Alexi Action, Dedpled",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "length": "02:18",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Infraction%2C_Alexi_Action%2C_Dedpled_-_Kick_Me.opus",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Kick Me\" by Infraction, Alexi Action, Dedpled\nhttps://commons.wikimedia.org/wiki/File:Infraction%2C_Alexi_Action%2C_Dedpled_-_Kick_Me.opus\nLicensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+    "notes": "Commons has not reviewed this licence yet. Check the source link on the page before a big project.",
+    "group": "commons"
+  },
+  {
+    "title": "Inferno (Brazilian Funk Sport)",
+    "artist": "Infraction, Emerel Gray",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "length": "01:44",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Infraction%2C_Emerel_Gray_-_Inferno_%28Brazilian_Funk_Sport%29.ogg",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Inferno (Brazilian Funk Sport)\" by Infraction, Emerel Gray\nhttps://commons.wikimedia.org/wiki/File:Infraction%2C_Emerel_Gray_-_Inferno_%28Brazilian_Funk_Sport%29.ogg\nLicensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+    "notes": "Commons has not reviewed this licence yet. Check the source link on the page before a big project.",
+    "group": "commons"
+  },
+  {
+    "title": "Krush Me (Phonk Krushfunk)",
+    "artist": "KRSHMVRK1, Alexi Action",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "length": "01:51",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:KRSHMVRK1%2C_Alexi_Action_-_Krush_Me_%28Phonk_Krushfunk%29.opus",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Krush Me (Phonk Krushfunk)\" by KRSHMVRK1, Alexi Action\nhttps://commons.wikimedia.org/wiki/File:KRSHMVRK1%2C_Alexi_Action_-_Krush_Me_%28Phonk_Krushfunk%29.opus\nLicensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+    "notes": "Commons has not reviewed this licence yet. Check the source link on the page before a big project.",
+    "group": "commons"
+  },
+  {
+    "title": "Ufo (Krushfunk Phonk)",
+    "artist": "KRSHMVRK1, Alexi Action",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "length": "04:29",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:KRSHMVRK1%2C_Alexi_Action_-_Ufo_%28Krushfunk_Phonk%29.opus",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Ufo (Krushfunk Phonk)\" by KRSHMVRK1, Alexi Action\nhttps://commons.wikimedia.org/wiki/File:KRSHMVRK1%2C_Alexi_Action_-_Ufo_%28Krushfunk_Phonk%29.opus\nLicensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+    "notes": "Commons has not reviewed this licence yet. Check the source link on the page before a big project.",
+    "group": "commons"
+  },
+  {
+    "title": "Dream",
+    "artist": "Tanish Kshatriya (UnKnownrNone)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "length": "01:15",
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Dream_By_Tanish_Kshatriya_aka_UnKnowrNone.wav",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Dream\" by Tanish Kshatriya (UnKnownrNone)\nhttps://commons.wikimedia.org/wiki/File:Dream_By_Tanish_Kshatriya_aka_UnKnowrNone.wav\nLicensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "Uploaded by its maker.",
+    "group": "commons"
+  },
+  {
+    "title": "Drift Phonk Beat By JH",
+    "artist": "Johnnie_Holiday",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "length": "00:51",
+    "source": "Freesound",
+    "page": "https://freesound.org/people/Johnnie_Holiday/sounds/704714",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "\"Drift Phonk Beat By JH\" by Johnnie_Holiday\nhttps://freesound.org/people/Johnnie_Holiday/sounds/704714\nLicensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+    "notes": "",
+    "group": "freesound"
+  },
+  {
+    "title": "Phonk Song [preview]",
+    "artist": "Seth_Makes_Sounds",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "length": "01:21",
+    "source": "Freesound",
+    "page": "https://freesound.org/people/Seth_Makes_Sounds/sounds/704410",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "",
+    "notes": "",
+    "group": "freesound"
   },
   {
     "title": "Ascend",
@@ -256,7 +1632,8 @@
       "energetic"
     ],
     "credit": "Ascend by Alex-Productions | https://onsound.eu/\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",
+    "group": "fsm"
   },
   {
     "title": "Ascend (fast version)",
@@ -275,7 +1652,8 @@
       "energetic"
     ],
     "credit": "Ascend (fast version) by Alex-Productions | https://onsound.eu/\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",
+    "group": "fsm"
   },
   {
     "title": "Badly",
@@ -295,7 +1673,8 @@
       "sporty"
     ],
     "credit": "Badly by Alex-Productions | https://onsound.eu/\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",
+    "group": "fsm"
   },
   {
     "title": "Brazilian Phonk",
@@ -313,7 +1692,8 @@
       "energetic"
     ],
     "credit": "Brazilian Phonk by Alex-Productions | https://onsound.eu/\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",
+    "group": "fsm"
   },
   {
     "title": "DARKNESS",
@@ -332,7 +1712,8 @@
       "cool"
     ],
     "credit": "DARKNESS by Alex-Productions | https://onsound.eu/\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",
+    "group": "fsm"
   },
   {
     "title": "Demons",
@@ -350,7 +1731,8 @@
       "energetic"
     ],
     "credit": "Demons by Alex-Productions | https://onsound.eu/\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",
+    "group": "fsm"
   },
   {
     "title": "Demons (Slowed Version)",
@@ -369,7 +1751,8 @@
       "dark"
     ],
     "credit": "Demons (Slowed Version) by Alex-Productions | https://onsound.eu/\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",
+    "group": "fsm"
   },
   {
     "title": "Fury",
@@ -389,7 +1772,8 @@
       "action"
     ],
     "credit": "Fury by Alex-Productions | https://onsound.eu/\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",
+    "group": "fsm"
   },
   {
     "title": "Last Call",
@@ -408,7 +1792,8 @@
       "dark"
     ],
     "credit": "Last Call by Alex-Productions | https://onsound.eu/\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",
+    "group": "fsm"
   },
   {
     "title": "Metaphonk",
@@ -427,7 +1812,8 @@
       "dark"
     ],
     "credit": "Metaphonk by Alex-Productions | https://onsound.eu/\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",
+    "group": "fsm"
   },
   {
     "title": "Night Drive",
@@ -446,7 +1832,8 @@
       "energetic"
     ],
     "credit": "Night Drive by Alex-Productions | https://onsound.eu/\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",
+    "group": "fsm"
   },
   {
     "title": "Night Drive (Slowed)",
@@ -464,7 +1851,8 @@
       "driving"
     ],
     "credit": "Night Drive (Slowed) by Alex-Productions | https://onsound.eu/\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",
+    "group": "fsm"
   },
   {
     "title": "Phonk Execution",
@@ -483,7 +1871,8 @@
       "driving"
     ],
     "credit": "Phonk Execution by Alex-Productions | https://onsound.eu/\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",
+    "group": "fsm"
   },
   {
     "title": "SLAY",
@@ -502,7 +1891,8 @@
       "action"
     ],
     "credit": "SLAY by Alex-Productions | https://onsound.eu/\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",
+    "group": "fsm"
   },
   {
     "title": "Slay (Sped Up)",
@@ -519,22 +1909,8 @@
       "energetic"
     ],
     "credit": "Slay (Sped Up) by Alex-Productions | https://onsound.eu/\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
-  },
-  {
-    "title": "t4k3 d0p3",
-    "artist": "DJ HU15051",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "length": "02:22",
-    "source": "Free Music Archive",
-    "page": "https://freemusicarchive.org/music/dj-hu15051/free-phonk/dj-hu15051-t4k3-d0p3/",
-    "file": null,
-    "sha256": null,
-    "bpm": null,
-    "moods": [],
-    "credit": "\"t4k3 d0p3\" by DJ HU15051\nhttps://freemusicarchive.org/music/dj-hu15051/free-phonk/dj-hu15051-t4k3-d0p3/\nLicensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
-    "notes": ""
+    "notes": "The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",
+    "group": "fsm"
   },
   {
     "title": "Sushi",
@@ -553,7 +1929,8 @@
       "cool"
     ],
     "credit": "Sushi by Flanzen | https://soundcloud.com/flanzen\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "fsm"
   },
   {
     "title": "Acceleration",
@@ -573,7 +1950,8 @@
       "energetic"
     ],
     "credit": "Acceleration by FSM Team | https://www.free-stock-music.com/artist.fsm-team.html\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 4.0\nhttps://creativecommons.org/licenses/by/4.0/",
-    "notes": "The site lists this track as not registered in Content ID."
+    "notes": "The site lists this track as not registered in Content ID.",
+    "group": "fsm"
   },
   {
     "title": "Ghost",
@@ -592,7 +1970,8 @@
       "criminal"
     ],
     "credit": "Ghost by FSM Team | https://www.free-stock-music.com/artist.fsm-team.html\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 4.0\nhttps://creativecommons.org/licenses/by/4.0/",
-    "notes": "The site lists this track as not registered in Content ID."
+    "notes": "The site lists this track as not registered in Content ID.",
+    "group": "fsm"
   },
   {
     "title": "Moonlit",
@@ -612,7 +1991,8 @@
       "driving"
     ],
     "credit": "Moonlit by FSM Team | https://www.free-stock-music.com/artist.fsm-team.html\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 4.0\nhttps://creativecommons.org/licenses/by/4.0/",
-    "notes": "The site lists this track as not registered in Content ID."
+    "notes": "The site lists this track as not registered in Content ID.",
+    "group": "fsm"
   },
   {
     "title": "Moonlit (Phonk Loop)",
@@ -632,82 +2012,8 @@
       "strange"
     ],
     "credit": "Moonlit (Phonk Loop) by FSM Team | https://www.free-stock-music.com/artist.fsm-team.html\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 4.0\nhttps://creativecommons.org/licenses/by/4.0/",
-    "notes": "The site lists this track as not registered in Content ID."
-  },
-  {
-    "title": "ONLY HUMAN",
-    "artist": "HoliznaCC0",
-    "license": "CC0 1.0",
-    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "length": "03:55",
-    "source": "Free Music Archive",
-    "page": "https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/only-human/",
-    "file": null,
-    "sha256": null,
-    "bpm": null,
-    "moods": [],
-    "credit": "",
-    "notes": ""
-  },
-  {
-    "title": "Pantheon",
-    "artist": "HoliznaCC0",
-    "license": "CC0 1.0",
-    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "length": "03:12",
-    "source": "Free Music Archive",
-    "page": "https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/pantheon/",
-    "file": null,
-    "sha256": null,
-    "bpm": null,
-    "moods": [],
-    "credit": "",
-    "notes": ""
-  },
-  {
-    "title": "Phonk ish",
-    "artist": "HoliznaCC0",
-    "license": "CC0 1.0",
-    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "length": "02:25",
-    "source": "Free Music Archive",
-    "page": "https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/phonk-ish/",
-    "file": null,
-    "sha256": null,
-    "bpm": null,
-    "moods": [],
-    "credit": "",
-    "notes": ""
-  },
-  {
-    "title": "Phonk Remix",
-    "artist": "HoliznaCC0",
-    "license": "CC0 1.0",
-    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "length": "02:49",
-    "source": "Free Music Archive",
-    "page": "https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/phonk-remix/",
-    "file": null,
-    "sha256": null,
-    "bpm": null,
-    "moods": [],
-    "credit": "",
-    "notes": ""
-  },
-  {
-    "title": "Re Adusjtment",
-    "artist": "HoliznaCC0",
-    "license": "CC0 1.0",
-    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "length": "04:02",
-    "source": "Free Music Archive",
-    "page": "https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/re-adusjtment/",
-    "file": null,
-    "sha256": null,
-    "bpm": null,
-    "moods": [],
-    "credit": "",
-    "notes": ""
+    "notes": "The site lists this track as not registered in Content ID.",
+    "group": "fsm"
   },
   {
     "title": "N e k o",
@@ -725,7 +2031,8 @@
       "moody"
     ],
     "credit": "N e k o by ikkun (ex. Barradeen) | https://soundcloud.com/ikkunwastaken\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY-SA 3.0\nhttps://creativecommons.org/licenses/by-sa/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "fsm"
   },
   {
     "title": "Fear",
@@ -743,7 +2050,8 @@
       "criminal"
     ],
     "credit": "Fear by MAITTRE | https://www.youtube.com/c/maittreofficial\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "fsm"
   },
   {
     "title": "Illusion",
@@ -761,7 +2069,8 @@
       "energetic"
     ],
     "credit": "Illusion by MAITTRE | https://www.youtube.com/c/maittreofficial\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "fsm"
   },
   {
     "title": "Phxntxm",
@@ -779,7 +2088,8 @@
       "moody"
     ],
     "credit": "Phxntxm by Mehul Choudhary | https://soundcloud.com/mehulchoudhary\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "fsm"
   },
   {
     "title": "Don’t Loose",
@@ -798,7 +2108,8 @@
       "cool"
     ],
     "credit": "Don’t Loose by Nettson | https://soundcloud.com/nettson\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "fsm"
   },
   {
     "title": "Ambush",
@@ -817,7 +2128,8 @@
       "moody"
     ],
     "credit": "Ambush by Pratzapp & Aadhithya | https://soundcloud.com/pratzapp\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "fsm"
   },
   {
     "title": "absolve",
@@ -834,7 +2146,8 @@
       "emotional"
     ],
     "credit": "absolve by Rexlambo | https://soundcloud.com/rexlambo\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "fsm"
   },
   {
     "title": "broken",
@@ -854,7 +2167,8 @@
       "moody"
     ],
     "credit": "broken by Rexlambo | https://soundcloud.com/rexlambo\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "fsm"
   },
   {
     "title": "cycle",
@@ -871,7 +2185,8 @@
       "emotional"
     ],
     "credit": "cycle by Rexlambo | https://soundcloud.com/rexlambo\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "fsm"
   },
   {
     "title": "flying love",
@@ -890,7 +2205,8 @@
       "melancholic"
     ],
     "credit": "flying love by Rexlambo | https://soundcloud.com/rexlambo\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "fsm"
   },
   {
     "title": "incident",
@@ -909,7 +2225,8 @@
       "criminal"
     ],
     "credit": "incident by Rexlambo | https://soundcloud.com/rexlambo\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "fsm"
   },
   {
     "title": "no chance",
@@ -927,7 +2244,8 @@
       "sad"
     ],
     "credit": "no chance by Rexlambo | https://soundcloud.com/rexlambo\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "fsm"
   },
   {
     "title": "rainy flower",
@@ -946,7 +2264,8 @@
       "nostalgic"
     ],
     "credit": "rainy flower by Rexlambo | https://soundcloud.com/rexlambo\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "fsm"
   },
   {
     "title": "two hearts",
@@ -966,7 +2285,8 @@
       "melancholic"
     ],
     "credit": "two hearts by Rexlambo | https://soundcloud.com/rexlambo\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "fsm"
   },
   {
     "title": "Massive",
@@ -985,7 +2305,8 @@
       "motivational"
     ],
     "credit": "Massive by VTEMO | https://onsound.eu\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "fsm"
   },
   {
     "title": "Dark Web",
@@ -1005,7 +2326,8 @@
       "moody"
     ],
     "credit": "Dark Web by yoitrax | https://soundcloud.com/yoitrax\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "fsm"
   },
   {
     "title": "Desert",
@@ -1023,7 +2345,8 @@
       "mysterious"
     ],
     "credit": "Desert by yoitrax | https://soundcloud.com/yoitrax\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 3.0\nhttps://creativecommons.org/licenses/by/3.0/",
-    "notes": ""
+    "notes": "",
+    "group": "fsm"
   },
   {
     "title": "Zim",
@@ -1043,6 +2366,1333 @@
       "pensive"
     ],
     "credit": "Zim by Yuey | https://soundcloud.com/yueyonthebeat\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons CC BY 4.0\nhttps://creativecommons.org/licenses/by/4.0/",
-    "notes": ""
+    "notes": "",
+    "group": "fsm"
+  },
+  {
+    "title": "GODSLAYER",
+    "artist": "1$K1",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:32",
+    "source": "NCS",
+    "page": "https://ncs.io/godslayer",
+    "file": null,
+    "sha256": null,
+    "bpm": 137,
+    "moods": [
+      "phonk",
+      "dark"
+    ],
+    "credit": "Song: 1$K1 - GODSLAYER [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/godslayer",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "DANGEROUS",
+    "artist": "ANGELPLAYA",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:46",
+    "source": "NCS",
+    "page": "https://ncs.io/dangerous",
+    "file": null,
+    "sha256": null,
+    "bpm": 147,
+    "moods": [
+      "phonk",
+      "heavy"
+    ],
+    "credit": "Song: ANGELPLAYA - DANGEROUS [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/dangerous",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "LET THEM HAVE IT",
+    "artist": "ANGELPLAYA",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:20",
+    "source": "NCS",
+    "page": "https://ncs.io/letthemhaveit",
+    "file": null,
+    "sha256": null,
+    "bpm": 117,
+    "moods": [
+      "phonk",
+      "dark"
+    ],
+    "credit": "Song: ANGELPLAYA - LET THEM HAVE IT [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/letthemhaveit",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "PLAYAS NEVER DIE",
+    "artist": "ANGELPLAYA",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:30",
+    "source": "NCS",
+    "page": "https://ncs.io/playasneverdie",
+    "file": null,
+    "sha256": null,
+    "bpm": 155,
+    "moods": [
+      "phonk",
+      "heavy"
+    ],
+    "credit": "Song: ANGELPLAYA - PLAYAS NEVER DIE [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/playasneverdie",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "PSYCHOPATHIC",
+    "artist": "ANGELPLAYA",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:29",
+    "source": "NCS",
+    "page": "https://ncs.io/psychopathic",
+    "file": null,
+    "sha256": null,
+    "bpm": 146,
+    "moods": [
+      "phonk",
+      "dark"
+    ],
+    "credit": "Song: ANGELPLAYA - PSYCHOPATHIC [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/psychopathic",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "PULL UP",
+    "artist": "ANGELPLAYA",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:03",
+    "source": "NCS",
+    "page": "https://ncs.io/pullup",
+    "file": null,
+    "sha256": null,
+    "bpm": 146,
+    "moods": [
+      "phonk",
+      "angry"
+    ],
+    "credit": "Song: ANGELPLAYA - PULL UP [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/pullup",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "FAVHELLA (feat. Mc Guidanny)",
+    "artist": "ANGELPLAYA, T-Mass, Mc Guidanny",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:56",
+    "source": "NCS",
+    "page": "https://ncs.io/favhella",
+    "file": null,
+    "sha256": null,
+    "bpm": 132,
+    "moods": [
+      "brazilian phonk",
+      "angry"
+    ],
+    "credit": "Song: ANGELPLAYA, T-Mass, Mc Guidanny - FAVHELLA (feat. Mc Guidanny) [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/favhella",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "The Redeemer",
+    "artist": "ANIZYZ, BVSSL7ON",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:33",
+    "source": "NCS",
+    "page": "https://ncs.io/theredeemer",
+    "file": null,
+    "sha256": null,
+    "bpm": 150,
+    "moods": [
+      "brazilian phonk",
+      "dark"
+    ],
+    "credit": "Song: ANIZYZ, BVSSL7ON - The Redeemer [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/theredeemer",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "From The Top",
+    "artist": "Ariis",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:58",
+    "source": "NCS",
+    "page": "https://ncs.io/fromthetop",
+    "file": null,
+    "sha256": null,
+    "bpm": 135,
+    "moods": [
+      "phonk",
+      "elegant"
+    ],
+    "credit": "Song: Ariis - From The Top [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/fromthetop",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Enemies",
+    "artist": "ATSMXN, XTOM",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:54",
+    "source": "NCS",
+    "page": "https://ncs.io/enemies",
+    "file": null,
+    "sha256": null,
+    "bpm": 126,
+    "moods": [
+      "phonk",
+      "angry"
+    ],
+    "credit": "Song: ATSMXN, XTOM - Enemies [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/enemies",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "The Raven",
+    "artist": "ATSMXN, XTOM",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:56",
+    "source": "NCS",
+    "page": "https://ncs.io/theraven",
+    "file": null,
+    "sha256": null,
+    "bpm": 119,
+    "moods": [
+      "phonk",
+      "heavy"
+    ],
+    "credit": "Song: ATSMXN, XTOM - The Raven [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/theraven",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "MONTAGEM FAVELA",
+    "artist": "CHASHKAKEFIRA, HRXSTAL (agent manager)",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:34",
+    "source": "NCS",
+    "page": "https://ncs.io/montagemfavela",
+    "file": null,
+    "sha256": null,
+    "bpm": 127,
+    "moods": [
+      "brazilian phonk",
+      "restless"
+    ],
+    "credit": "Song: CHASHKAKEFIRA, HRXSTAL (agent manager) - MONTAGEM FAVELA [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/montagemfavela",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "LA VIDA!",
+    "artist": "CryJaxx, MVRPHiN, Lucy Malfroy",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:14",
+    "source": "NCS",
+    "page": "https://ncs.io/lavida",
+    "file": null,
+    "sha256": null,
+    "bpm": 130,
+    "moods": [
+      "phonk",
+      "happy"
+    ],
+    "credit": "Song: CryJaxx, MVRPHiN, Lucy Malfroy - LA VIDA! [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/lavida",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "COM BOTA",
+    "artist": "crysstales, cape",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:26",
+    "source": "NCS",
+    "page": "https://ncs.io/combota",
+    "file": null,
+    "sha256": null,
+    "bpm": 115,
+    "moods": [
+      "brazilian phonk",
+      "happy"
+    ],
+    "credit": "Song: crysstales, cape - COM BOTA [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/combota",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "TAKE THE SKY",
+    "artist": "crysstales, DJ YHR, HRXSTAL",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:33",
+    "source": "NCS",
+    "page": "https://ncs.io/takethesky",
+    "file": null,
+    "sha256": null,
+    "bpm": 140,
+    "moods": [
+      "brazilian phonk",
+      "heavy"
+    ],
+    "credit": "Song: crysstales, DJ YHR, HRXSTAL - TAKE THE SKY [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/takethesky",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "fade",
+    "artist": "dashie",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:27",
+    "source": "NCS",
+    "page": "https://ncs.io/dashie_fade",
+    "file": null,
+    "sha256": null,
+    "bpm": 129,
+    "moods": [
+      "brazilian phonk",
+      "dreamy"
+    ],
+    "credit": "Song: dashie - fade [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/dashie_fade",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "INDUSTRY KISS",
+    "artist": "DIPIENS, HRXSTAL",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:33",
+    "source": "NCS",
+    "page": "https://ncs.io/industrykiss",
+    "file": null,
+    "sha256": null,
+    "bpm": 154,
+    "moods": [
+      "brazilian phonk",
+      "dark"
+    ],
+    "credit": "Song: DIPIENS, HRXSTAL - INDUSTRY KISS [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/industrykiss",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "EXECUTIONER",
+    "artist": "DJ FKU",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:30",
+    "source": "NCS",
+    "page": "https://ncs.io/executioner",
+    "file": null,
+    "sha256": null,
+    "bpm": 120,
+    "moods": [
+      "phonk",
+      "dark"
+    ],
+    "credit": "Song: DJ FKU - EXECUTIONER [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/executioner",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Fearless Funk",
+    "artist": "DR MØB, Chris Linton",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:19",
+    "source": "NCS",
+    "page": "https://ncs.io/fearlessfunk",
+    "file": null,
+    "sha256": null,
+    "bpm": 130,
+    "moods": [
+      "brazilian phonk",
+      "dark"
+    ],
+    "credit": "Song: DR MØB, Chris Linton - Fearless Funk [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/fearlessfunk",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "BANE",
+    "artist": "Emin Nilsen",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:01",
+    "source": "NCS",
+    "page": "https://ncs.io/bane",
+    "file": null,
+    "sha256": null,
+    "bpm": 139,
+    "moods": [
+      "brazilian phonk",
+      "dreamy"
+    ],
+    "credit": "Song: Emin Nilsen - BANE [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/bane",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Vida Nova",
+    "artist": "Emin Nilsen",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:57",
+    "source": "NCS",
+    "page": "https://ncs.io/vidanova",
+    "file": null,
+    "sha256": null,
+    "bpm": 153,
+    "moods": [
+      "brazilian phonk",
+      "dark"
+    ],
+    "credit": "Song: Emin Nilsen - Vida Nova [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/vidanova",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "BANDIDO FUNK",
+    "artist": "Emin Nilsen, Kamran747",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:06",
+    "source": "NCS",
+    "page": "https://ncs.io/bandidofunk",
+    "file": null,
+    "sha256": null,
+    "bpm": 131,
+    "moods": [
+      "brazilian phonk",
+      "chasing"
+    ],
+    "credit": "Song: Emin Nilsen, Kamran747 - BANDIDO FUNK [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/bandidofunk",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "uWu BURST",
+    "artist": "FLAYA PLAYA, Maikubi, Nomeli",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:53",
+    "source": "NCS",
+    "page": "https://ncs.io/uwuburst",
+    "file": null,
+    "sha256": null,
+    "bpm": 123,
+    "moods": [
+      "phonk",
+      "happy"
+    ],
+    "credit": "Song: FLAYA PLAYA, Maikubi, Nomeli - uWu BURST [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/uwuburst",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Rally Up!",
+    "artist": "Grioten, XI$OW",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:34",
+    "source": "NCS",
+    "page": "https://ncs.io/rallyup",
+    "file": null,
+    "sha256": null,
+    "bpm": 131,
+    "moods": [
+      "brazilian phonk",
+      "chasing"
+    ],
+    "credit": "Song: Grioten, XI$OW - Rally Up! [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/rallyup",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "MONTAGEM INDIA",
+    "artist": "GxL",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:43",
+    "source": "NCS",
+    "page": "https://ncs.io/montagemindia",
+    "file": null,
+    "sha256": null,
+    "bpm": 130,
+    "moods": [
+      "phonk",
+      "angry"
+    ],
+    "credit": "Song: GxL - MONTAGEM INDIA [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/montagemindia",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Intranet Crush",
+    "artist": "hiræth, Willix",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:16",
+    "source": "NCS",
+    "page": "https://ncs.io/intranetcrush",
+    "file": null,
+    "sha256": null,
+    "bpm": 135,
+    "moods": [
+      "brazilian phonk",
+      "heavy"
+    ],
+    "credit": "Song: hiræth, Willix - Intranet Crush [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/intranetcrush",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Kapoeira Phonk",
+    "artist": "HXDES, DYNAMIS",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:33",
+    "source": "NCS",
+    "page": "https://ncs.io/kapoeiraphonk",
+    "file": null,
+    "sha256": null,
+    "bpm": 130,
+    "moods": [
+      "brazilian phonk",
+      "angry"
+    ],
+    "credit": "Song: HXDES, DYNAMIS - Kapoeira Phonk [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/kapoeiraphonk",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Lock n' Load",
+    "artist": "HXI",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:49",
+    "source": "NCS",
+    "page": "https://ncs.io/locknload",
+    "file": null,
+    "sha256": null,
+    "bpm": 131,
+    "moods": [
+      "phonk",
+      "angry"
+    ],
+    "credit": "Song: HXI - Lock n' Load [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/locknload",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Round Around",
+    "artist": "HXI, Nateki",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:55",
+    "source": "NCS",
+    "page": "https://ncs.io/roundaround",
+    "file": null,
+    "sha256": null,
+    "bpm": 122,
+    "moods": [
+      "phonk",
+      "dreamy"
+    ],
+    "credit": "Song: HXI, Nateki - Round Around [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/roundaround",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Escape (Juan Dileju & Sam Ourt VIP Mix)",
+    "artist": "Juan Dileju, Sam Ourt, AKIAL, Srikar",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:17",
+    "source": "NCS",
+    "page": "https://ncs.io/escape_vip",
+    "file": null,
+    "sha256": null,
+    "bpm": 120,
+    "moods": [
+      "phonk",
+      "dark"
+    ],
+    "credit": "Song: Juan Dileju, Sam Ourt, AKIAL, Srikar - Escape (Juan Dileju & Sam Ourt VIP Mix) [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/escape_vip",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Royalty Funk",
+    "artist": "LXNGVX, Maestro Chives",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:57",
+    "source": "NCS",
+    "page": "https://ncs.io/royaltyfunk",
+    "file": null,
+    "sha256": null,
+    "bpm": 160,
+    "moods": [
+      "brazilian phonk",
+      "mysterious"
+    ],
+    "credit": "Song: LXNGVX, Maestro Chives - Royalty Funk [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/royaltyfunk",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Mortals (Funk Remix)",
+    "artist": "LXNGVX, Warriyo, Laura Brehm",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:26",
+    "source": "NCS",
+    "page": "https://ncs.io/mortalsfunk",
+    "file": null,
+    "sha256": null,
+    "bpm": 115,
+    "moods": [
+      "brazilian phonk",
+      "dreamy"
+    ],
+    "credit": "Song: LXNGVX, Warriyo, Laura Brehm - Mortals (Funk Remix) [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/mortalsfunk",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "X2",
+    "artist": "MUPP",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:58",
+    "source": "NCS",
+    "page": "https://ncs.io/muppx2",
+    "file": null,
+    "sha256": null,
+    "bpm": 130,
+    "moods": [
+      "brazilian phonk",
+      "dreamy"
+    ],
+    "credit": "Song: MUPP - X2 [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/muppx2",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "AYUDA",
+    "artist": "MXRCVRY",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:50",
+    "source": "NCS",
+    "page": "https://ncs.io/ayuda",
+    "file": null,
+    "sha256": null,
+    "bpm": 150,
+    "moods": [
+      "brazilian phonk",
+      "glamorous"
+    ],
+    "credit": "Song: MXRCVRY - AYUDA [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/ayuda",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "FAVELA",
+    "artist": "MXZI, DENO",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:19",
+    "source": "NCS",
+    "page": "https://ncs.io/favela",
+    "file": null,
+    "sha256": null,
+    "bpm": 130,
+    "moods": [
+      "brazilian phonk",
+      "eccentric"
+    ],
+    "credit": "Song: MXZI, DENO - FAVELA [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/favela",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Montagem Toma",
+    "artist": "MXZI, SK3TCH01, X972",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:03",
+    "source": "NCS",
+    "page": "https://ncs.io/montagemtoma",
+    "file": null,
+    "sha256": null,
+    "bpm": 130,
+    "moods": [
+      "brazilian phonk",
+      "restless"
+    ],
+    "credit": "Song: MXZI, SK3TCH01, X972 - Montagem Toma [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/montagemtoma",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "For You",
+    "artist": "NECROLX, SYNTHEZAAR",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "03:03",
+    "source": "NCS",
+    "page": "https://ncs.io/ns_foryou",
+    "file": null,
+    "sha256": null,
+    "bpm": 131,
+    "moods": [
+      "phonk",
+      "chasing"
+    ],
+    "credit": "Song: NECROLX, SYNTHEZAAR - For You [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/ns_foryou",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "DANÇA DO VERÃO",
+    "artist": "NXGHT!, SH3RWIN, Scythermane",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:13",
+    "source": "NCS",
+    "page": "https://ncs.io/ddv",
+    "file": null,
+    "sha256": null,
+    "bpm": 136,
+    "moods": [
+      "phonk",
+      "restless"
+    ],
+    "credit": "Song: NXGHT!, SH3RWIN, Scythermane - DANÇA DO VERÃO [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/ddv",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Keep You",
+    "artist": "Rameses B",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:42",
+    "source": "NCS",
+    "page": "https://ncs.io/rb_keepyou",
+    "file": null,
+    "sha256": null,
+    "bpm": 87,
+    "moods": [
+      "phonk",
+      "dreamy"
+    ],
+    "credit": "Song: Rameses B - Keep You [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/rb_keepyou",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "OFFLINE",
+    "artist": "Rameses B, eerie",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:39",
+    "source": "NCS",
+    "page": "https://ncs.io/offline",
+    "file": null,
+    "sha256": null,
+    "bpm": 126,
+    "moods": [
+      "phonk",
+      "chasing"
+    ],
+    "credit": "Song: Rameses B, eerie - OFFLINE [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/offline",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Never Knew Me",
+    "artist": "Rameses B, Veela",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "03:33",
+    "source": "NCS",
+    "page": "https://ncs.io/nkm",
+    "file": null,
+    "sha256": null,
+    "bpm": 96,
+    "moods": [
+      "phonk",
+      "dark"
+    ],
+    "credit": "Song: Rameses B, Veela - Never Knew Me [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/nkm",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Faster",
+    "artist": "Razihel",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:07",
+    "source": "NCS",
+    "page": "https://ncs.io/faster",
+    "file": null,
+    "sha256": null,
+    "bpm": 123,
+    "moods": [
+      "phonk",
+      "heavy"
+    ],
+    "credit": "Song: Razihel - Faster [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/faster",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "CONNECTION",
+    "artist": "Rxm リム",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:49",
+    "source": "NCS",
+    "page": "https://ncs.io/connection",
+    "file": null,
+    "sha256": null,
+    "bpm": 121,
+    "moods": [
+      "phonk",
+      "mysterious"
+    ],
+    "credit": "Song: Rxm リム - CONNECTION [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/connection",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "LOOK AT ME!",
+    "artist": "Rxm リム",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "03:02",
+    "source": "NCS",
+    "page": "https://ncs.io/lookatme",
+    "file": null,
+    "sha256": null,
+    "bpm": 121,
+    "moods": [
+      "phonk",
+      "angry"
+    ],
+    "credit": "Song: Rxm リム - LOOK AT ME! [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/lookatme",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Vem Lenta!",
+    "artist": "Sayfalse, KPHK, Eluvo",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:14",
+    "source": "NCS",
+    "page": "https://ncs.io/vemlenta",
+    "file": null,
+    "sha256": null,
+    "bpm": 130,
+    "moods": [
+      "brazilian phonk",
+      "restless"
+    ],
+    "credit": "Song: Sayfalse, KPHK, Eluvo - Vem Lenta! [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/vemlenta",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "la playa",
+    "artist": "SK3TCH01, X972",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:13",
+    "source": "NCS",
+    "page": "https://ncs.io/laplaya",
+    "file": null,
+    "sha256": null,
+    "bpm": 130,
+    "moods": [
+      "brazilian phonk",
+      "eccentric"
+    ],
+    "credit": "Song: SK3TCH01, X972 - la playa [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/laplaya",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Sold Dreams",
+    "artist": "Slowboy, Rizó, NØCTRIS",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:32",
+    "source": "NCS",
+    "page": "https://ncs.io/solddreams",
+    "file": null,
+    "sha256": null,
+    "bpm": 128,
+    "moods": [
+      "phonk",
+      "dark"
+    ],
+    "credit": "Song: Slowboy, Rizó, NØCTRIS - Sold Dreams [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/solddreams",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Curse",
+    "artist": "Strybo",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:30",
+    "source": "NCS",
+    "page": "https://ncs.io/curse",
+    "file": null,
+    "sha256": null,
+    "bpm": 130,
+    "moods": [
+      "phonk",
+      "mysterious"
+    ],
+    "credit": "Song: Strybo - Curse [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/curse",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Feel Good Funk",
+    "artist": "Syn Cole, Nakama",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:37",
+    "source": "NCS",
+    "page": "https://ncs.io/feelgoodfunk",
+    "file": null,
+    "sha256": null,
+    "bpm": 124,
+    "moods": [
+      "brazilian phonk",
+      "quirky"
+    ],
+    "credit": "Song: Syn Cole, Nakama - Feel Good Funk [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/feelgoodfunk",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "AIWA",
+    "artist": "THIRST",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:45",
+    "source": "NCS",
+    "page": "https://ncs.io/aiwa",
+    "file": null,
+    "sha256": null,
+    "bpm": 105,
+    "moods": [
+      "phonk",
+      "eccentric"
+    ],
+    "credit": "Song: THIRST - AIWA [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/aiwa",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "fellshortofhell",
+    "artist": "THIRST",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:49",
+    "source": "NCS",
+    "page": "https://ncs.io/fellshortofhell",
+    "file": null,
+    "sha256": null,
+    "bpm": 153,
+    "moods": [
+      "phonk",
+      "dark"
+    ],
+    "credit": "Song: THIRST - fellshortofhell [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/fellshortofhell",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "BUSSIN'",
+    "artist": "TWISTED",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:27",
+    "source": "NCS",
+    "page": "https://ncs.io/bussin",
+    "file": null,
+    "sha256": null,
+    "bpm": 131,
+    "moods": [
+      "brazilian phonk",
+      "dark"
+    ],
+    "credit": "Song: TWISTED - BUSSIN' [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/bussin",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Dangerous",
+    "artist": "VOLT VISION, Beneath My Shade",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:02",
+    "source": "NCS",
+    "page": "https://ncs.io/vv_dangerous",
+    "file": null,
+    "sha256": null,
+    "bpm": 134,
+    "moods": [
+      "phonk",
+      "angry"
+    ],
+    "credit": "Song: VOLT VISION, Beneath My Shade - Dangerous [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/vv_dangerous",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Hide Your Heart",
+    "artist": "VOLT VISION, BRIGHTDVWN",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:44",
+    "source": "NCS",
+    "page": "https://ncs.io/hideyourheart",
+    "file": null,
+    "sha256": null,
+    "bpm": 130,
+    "moods": [
+      "phonk",
+      "dark"
+    ],
+    "credit": "Song: VOLT VISION, BRIGHTDVWN - Hide Your Heart [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/hideyourheart",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Blade Fury",
+    "artist": "VØJ, ATSMXN",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "02:00",
+    "source": "NCS",
+    "page": "https://ncs.io/bladefury",
+    "file": null,
+    "sha256": null,
+    "bpm": 120,
+    "moods": [
+      "phonk",
+      "angry"
+    ],
+    "credit": "Song: VØJ, ATSMXN - Blade Fury [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/bladefury",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "BUSSIN' (xxephyrr remix)",
+    "artist": "xxephyrr, TWISTED",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:39",
+    "source": "NCS",
+    "page": "https://ncs.io/bussinxxephyrrremixremix",
+    "file": null,
+    "sha256": null,
+    "bpm": 130,
+    "moods": [
+      "brazilian phonk",
+      "heavy"
+    ],
+    "credit": "Song: xxephyrr, TWISTED - BUSSIN' (xxephyrr remix) [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/bussinxxephyrrremixremix",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Sky Verse",
+    "artist": "Yarimov, Luuna, Lieless",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:42",
+    "source": "NCS",
+    "page": "https://ncs.io/skyverse",
+    "file": null,
+    "sha256": null,
+    "bpm": 116,
+    "moods": [
+      "brazilian phonk",
+      "dark"
+    ],
+    "credit": "Song: Yarimov, Luuna, Lieless - Sky Verse [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/skyverse",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Bad Habit (feat. Zaug) - Phonk Version",
+    "artist": "Zaug, Jéja",
+    "license": "NCS usage policy",
+    "license_url": "https://ncs.io/usage-policy",
+    "length": "01:39",
+    "source": "NCS",
+    "page": "https://ncs.io/badhabit-phonk",
+    "file": null,
+    "sha256": null,
+    "bpm": 145,
+    "moods": [
+      "phonk",
+      "dark"
+    ],
+    "credit": "Song: Zaug, Jéja - Bad Habit (feat. Zaug) - Phonk Version [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/badhabit-phonk",
+    "notes": "",
+    "group": "ncs"
+  },
+  {
+    "title": "Adrenaline Drive",
+    "artist": "Aylex",
+    "license": "Free To Use licence",
+    "license_url": "https://freetouse.com/license",
+    "length": "",
+    "source": "Free To Use",
+    "page": "https://freetouse.com/music/aylex/adrenaline-drive",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "Music from Free To Use\nSource: https://freetouse.com/music\nAdrenaline Drive by Aylex",
+    "notes": "",
+    "group": "ftu"
+  },
+  {
+    "title": "Back To Life",
+    "artist": "Aylex",
+    "license": "Free To Use licence",
+    "license_url": "https://freetouse.com/license",
+    "length": "",
+    "source": "Free To Use",
+    "page": "https://freetouse.com/music/aylex/back-to-life",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "Music from Free To Use\nSource: https://freetouse.com/music\nBack To Life by Aylex",
+    "notes": "",
+    "group": "ftu"
+  },
+  {
+    "title": "Freaky",
+    "artist": "Aylex",
+    "license": "Free To Use licence",
+    "license_url": "https://freetouse.com/license",
+    "length": "",
+    "source": "Free To Use",
+    "page": "https://freetouse.com/music/aylex/freaky",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "Music from Free To Use\nSource: https://freetouse.com/music\nFreaky by Aylex",
+    "notes": "",
+    "group": "ftu"
+  },
+  {
+    "title": "I Can Fly",
+    "artist": "Aylex",
+    "license": "Free To Use licence",
+    "license_url": "https://freetouse.com/license",
+    "length": "",
+    "source": "Free To Use",
+    "page": "https://freetouse.com/music/aylex/i-can-fly",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "Music from Free To Use\nSource: https://freetouse.com/music\nI Can Fly by Aylex",
+    "notes": "",
+    "group": "ftu"
+  },
+  {
+    "title": "LOUD",
+    "artist": "Aylex",
+    "license": "Free To Use licence",
+    "license_url": "https://freetouse.com/license",
+    "length": "",
+    "source": "Free To Use",
+    "page": "https://freetouse.com/music/aylex/loud",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "Music from Free To Use\nSource: https://freetouse.com/music\nLOUD by Aylex",
+    "notes": "",
+    "group": "ftu"
+  },
+  {
+    "title": "Off Road",
+    "artist": "Aylex",
+    "license": "Free To Use licence",
+    "license_url": "https://freetouse.com/license",
+    "length": "",
+    "source": "Free To Use",
+    "page": "https://freetouse.com/music/aylex/off-road",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "Music from Free To Use\nSource: https://freetouse.com/music\nOff Road by Aylex",
+    "notes": "",
+    "group": "ftu"
+  },
+  {
+    "title": "This Is Phonk",
+    "artist": "Aylex",
+    "license": "Free To Use licence",
+    "license_url": "https://freetouse.com/license",
+    "length": "",
+    "source": "Free To Use",
+    "page": "https://freetouse.com/music/aylex/this-is-phonk",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "Music from Free To Use\nSource: https://freetouse.com/music\nThis Is Phonk by Aylex",
+    "notes": "",
+    "group": "ftu"
+  },
+  {
+    "title": "Move To",
+    "artist": "Unheard",
+    "license": "Free To Use licence",
+    "license_url": "https://freetouse.com/license",
+    "length": "",
+    "source": "Free To Use",
+    "page": "https://freetouse.com/music/unheard/move-to",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "Music from Free To Use\nSource: https://freetouse.com/music\nMove To by Unheard",
+    "notes": "",
+    "group": "ftu"
+  },
+  {
+    "title": "Drifting",
+    "artist": "VTEMO",
+    "license": "Free To Use licence",
+    "license_url": "https://freetouse.com/license",
+    "length": "",
+    "source": "Free To Use",
+    "page": "https://freetouse.com/music/vtemo/drifting",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "Music from Free To Use\nSource: https://freetouse.com/music\nDrifting by VTEMO",
+    "notes": "",
+    "group": "ftu"
+  },
+  {
+    "title": "Passed Away",
+    "artist": "VTEMO",
+    "license": "Free To Use licence",
+    "license_url": "https://freetouse.com/license",
+    "length": "",
+    "source": "Free To Use",
+    "page": "https://freetouse.com/music/vtemo/passed-away",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "Music from Free To Use\nSource: https://freetouse.com/music\nPassed Away by VTEMO",
+    "notes": "",
+    "group": "ftu"
+  },
+  {
+    "title": "Take That",
+    "artist": "VTEMO",
+    "license": "Free To Use licence",
+    "license_url": "https://freetouse.com/license",
+    "length": "",
+    "source": "Free To Use",
+    "page": "https://freetouse.com/music/vtemo/take-that",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "Music from Free To Use\nSource: https://freetouse.com/music\nTake That by VTEMO",
+    "notes": "",
+    "group": "ftu"
+  },
+  {
+    "title": "Aura Power",
+    "artist": "Walen",
+    "license": "Free To Use licence",
+    "license_url": "https://freetouse.com/license",
+    "length": "",
+    "source": "Free To Use",
+    "page": "https://freetouse.com/music/walen/aura-power",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "Music from Free To Use\nSource: https://freetouse.com/music\nAura Power by Walen",
+    "notes": "",
+    "group": "ftu"
+  },
+  {
+    "title": "Brazilian Hype",
+    "artist": "Walen",
+    "license": "Free To Use licence",
+    "license_url": "https://freetouse.com/license",
+    "length": "",
+    "source": "Free To Use",
+    "page": "https://freetouse.com/music/walen/brazilian-hype",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "Music from Free To Use\nSource: https://freetouse.com/music\nBrazilian Hype by Walen",
+    "notes": "",
+    "group": "ftu"
+  },
+  {
+    "title": "HEADPHONK",
+    "artist": "Walen",
+    "license": "Free To Use licence",
+    "license_url": "https://freetouse.com/license",
+    "length": "",
+    "source": "Free To Use",
+    "page": "https://freetouse.com/music/walen/headphonk",
+    "file": null,
+    "sha256": null,
+    "bpm": null,
+    "moods": [],
+    "credit": "Music from Free To Use\nSource: https://freetouse.com/music\nHEADPHONK by Walen",
+    "notes": "",
+    "group": "ftu"
   }
 ]

@@ -1,211 +1,658 @@
-title,artist,license,license_url,length,source,page,file,sha256,bpm,moods,credit,notes
+title,artist,license,license_url,length,source,page,file,sha256,bpm,moods,credit,notes,group
+CORA 135,209 SINS,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,02:38,"archive.org, artist upload",https://archive.org/details/https209sins.bandcamp.comtrack135,tracks/cc-by/209-sins-cora-135.mp3,ead21d71212ec0e143d4886d4f9c0c64ebc591c5edd10222a29a30f3d1fe56cd,,,"""CORA 135"" by 209 SINS
+https://archive.org/details/https209sins.bandcamp.comtrack135
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",,hosted
+KILLA KRUSHER!,hary_,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,02:09,"archive.org, artist upload",https://archive.org/details/musicas_3746389a6a860b3602648b49a7a6,tracks/cc-by/hary-killa-krusher.mp3,ce7ba5688c8591f249e13ca8f7c6455339988aada98233a11dcf1f9b13ec20c5,,,"""KILLA KRUSHER!"" by hary_
+https://archive.org/details/musicas_3746389a6a860b3602648b49a7a6
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/","Also on Spotify and Apple Music, so a Content ID claim is possible.",hosted
 slow toxin (red-eyed beast),katarina_rose,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:38,ccMixter,https://ccmixter.org/files/katarina_rose/65540,tracks/cc-by/katarina-rose-slow-toxin-red-eyed-beast.mp3,c49e3191d20b6051128d9c1d3c2c88e9f6677f38e7a37d96c6b8fa68ca87652d,,,"""slow toxin (red-eyed beast)"" by katarina_rose
 https://ccmixter.org/files/katarina_rose/65540
 Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
-Based on ""Red Eyed Beast"" by Skye Jordan, CC BY 3.0: https://ccmixter.org/files/SkyeJordan/64884",Has vocals.
+Based on ""Red Eyed Beast"" by Skye Jordan, CC BY 3.0: https://ccmixter.org/files/SkyeJordan/64884",Has vocals.,hosted
+GamezzZ In Our BrainzzZ,KilljoyaTravesty,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,05:18,"archive.org, artist upload",https://archive.org/details/killjoya-travesty-gamezz-z-in-our-brainzz-z-prod.-killjoya-travesty,tracks/cc-by/killjoyatravesty-gamezzz-in-our-brainzzz.mp3,0292bfdce3ad2fd16cd5baf644954f81ca8b2e6a96aea253a8cd10f7e2d9bebd,,,"""GamezzZ In Our BrainzzZ"" by KilljoyaTravesty
+https://archive.org/details/killjoya-travesty-gamezz-z-in-our-brainzz-z-prod.-killjoya-travesty
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/","Horrorcore rap vocals, likely explicit.",hosted
+Unseen,KilljoyaTravesty,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,01:01,"archive.org, artist upload",https://archive.org/details/killjoya-travsty-unseen-prod-.-killjoya-travsty,tracks/cc-by/killjoyatravesty-unseen.mp3,3f944e2a8ca543e91b1337b7c1557c482ba10541d970fd555b78b525d5cd0407,,,"""Unseen"" by KilljoyaTravesty
+https://archive.org/details/killjoya-travsty-unseen-prod-.-killjoya-travsty
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/","Horrorcore rap vocals, likely explicit.",hosted
+newphonk,M0ky,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,02:05,"archive.org, artist upload",https://archive.org/details/newphonk,tracks/cc-by/m0ky-newphonk.mp3,2750091dae834fc7597b7c291d81c4e3520267fc06cc58cb897a3cf0c7546395,,,"""newphonk"" by M0ky
+https://archive.org/details/newphonk
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",,hosted
+phonktheree,M0ky,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,02:36,"archive.org, artist upload",https://archive.org/details/phonktheree,tracks/cc-by/m0ky-phonktheree.mp3,de768982d629740777b2eff01d81d6cdf697855bf762b56de8271ff71d11c178,,,"""phonktheree"" by M0ky
+https://archive.org/details/phonktheree
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",,hosted
+Phönk,M0ky,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,02:32,"archive.org, artist upload",https://archive.org/details/phonk_202404,tracks/cc-by/m0ky-phonk.mp3,910198a977eea49a047bcb7c92a3d1df1f91e92ecdde58475c7de119f6f26040,,,"""Phönk"" by M0ky
+https://archive.org/details/phonk_202404
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",,hosted
 This Is Phonk,MKHLSDRV,CC BY-SA 3.0,https://creativecommons.org/licenses/by-sa/3.0/,03:26,"Jamendo, via archive.org",https://archive.org/details/jamendo-477813,tracks/cc-by-sa/mkhlsdrv-this-is-phonk.mp3,0e441b843f4b9fb7e29f60fa16400e312909212f467cfafc38728e2f1b09b58d,,,"""This Is Phonk"" by MKHLSDRV
 https://archive.org/details/jamendo-477813
-Licensed under CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/",
+Licensed under CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/",,hosted
 808s & Cognac,Moonwalk,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,01:18,"Jamendo, via archive.org",https://archive.org/details/jamendo-525523,tracks/cc-by/moonwalk-808s-cognac.mp3,99492104010838eb412bc4318f94e29f7cf43a4b7c046bcc03351496381a7635,,,"""808s & Cognac"" by Moonwalk
 https://archive.org/details/jamendo-525523
-Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",,hosted
 Dirty Drums,Moonwalk,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,01:34,"Jamendo, via archive.org",https://archive.org/details/jamendo-525527,tracks/cc-by/moonwalk-dirty-drums.mp3,45871a4057ba1905a44f831c59041cb7142ed0ce617e4a3fbb39c784662b875c,,,"""Dirty Drums"" by Moonwalk
 https://archive.org/details/jamendo-525527
-Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",,hosted
 Grillz & Gold,Moonwalk,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:50,"Jamendo, via archive.org",https://archive.org/details/jamendo-525522,tracks/cc-by/moonwalk-grillz-gold.mp3,010dab4f71ab303a894c7003ef4ab98e0ae912759ed797f3f95b13634afef9a7,,,"""Grillz & Gold"" by Moonwalk
 https://archive.org/details/jamendo-525522
-Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",,hosted
 Hazy Highways,Moonwalk,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:22,"Jamendo, via archive.org",https://archive.org/details/jamendo-525525,tracks/cc-by/moonwalk-hazy-highways.mp3,48ac388a955d8e901ca2499d0cc6a86b8123f546f460a3b88979d65d5993e03a,,,"""Hazy Highways"" by Moonwalk
 https://archive.org/details/jamendo-525525
-Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",,hosted
 Leanin' & Meanin',Moonwalk,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,01:34,"Jamendo, via archive.org",https://archive.org/details/jamendo-525526,tracks/cc-by/moonwalk-leanin-meanin.mp3,ae06c3ec8ff4c5c4e2f50a4293fb3892acd43f1b0b08e5bdd9deecb98b4f99d9,,,"""Leanin' & Meanin'"" by Moonwalk
 https://archive.org/details/jamendo-525526
-Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",,hosted
 Low & Slow,Moonwalk,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,01:22,"Jamendo, via archive.org",https://archive.org/details/jamendo-525521,tracks/cc-by/moonwalk-low-slow.mp3,c4fa856e4709855a192f3c8c824facc092b72c16f4a1aeb6294873e70b5ed0f7,,,"""Low & Slow"" by Moonwalk
 https://archive.org/details/jamendo-525521
-Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",,hosted
 Tokio Drift,Moonwalk,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,01:21,"Jamendo, via archive.org",https://archive.org/details/jamendo-525524,tracks/cc-by/moonwalk-tokio-drift.mp3,5981ec7587ac84eea3e57d9c0ec56d026df7b3fdc1bf1387d927c646364cdd11,,,"""Tokio Drift"" by Moonwalk
 https://archive.org/details/jamendo-525524
-Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",,hosted
+43 MP 5,n0cta,CC0 1.0,https://creativecommons.org/publicdomain/zero/1.0/,03:12,"archive.org, artist upload",https://archive.org/details/43-mp-5,tracks/cc0/n0cta-43-mp-5.mp3,d90a363d43420ae1444c99994a6dcb4d814b22d2bf8b9278d6a1de44a4944ab9,,,,,hosted
+Break Master,PHILePHIL,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,03:07,"archive.org, artist upload",https://archive.org/details/break-master,tracks/cc-by-sa/philephil-break-master.mp3,87d761105758967255c21ff2a2004fda68a44f2004ba336f78646b10a331b900,,,"""Break Master"" by PHILePHIL
+https://archive.org/details/break-master
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",,hosted
+Murder Notes,Pro Melody,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,01:42,"archive.org, artist upload",https://archive.org/details/murder-notes,tracks/cc-by/pro-melody-murder-notes.mp3,28d7b2c052028a505077fce7db82df31eb1007f9d531e72028ce21f7cc89f128,,,"""Murder Notes"" by Pro Melody
+https://archive.org/details/murder-notes
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",,hosted
+A Symphony Of Deception,Reborn Rulz,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,03:54,"archive.org, artist upload",https://archive.org/details/a-symphony-of-deception,tracks/cc-by/reborn-rulz-a-symphony-of-deception.mp3,7e632ef9c837693287618c3dd44f10402cdc20eec05958334c80c34707d29db2,,,"""A Symphony Of Deception"" by Reborn Rulz
+https://archive.org/details/a-symphony-of-deception
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",,hosted
 Between the Masks and the Silence,Skye Jordan,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,04:40,ccMixter,https://ccmixter.org/files/SkyeJordan/68891,tracks/cc-by/skye-jordan-between-the-masks-and-the-silence.mp3,2556a7d71cff31e9139df01bb0215fa9c29689aeb6bf76c713910cbec83ac273,,,"""Between the Masks and the Silence"" by Skye Jordan
 https://ccmixter.org/files/SkyeJordan/68891
-Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",,hosted
 Binding Curse,Skye Jordan,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,02:06,ccMixter,https://ccmixter.org/files/SkyeJordan/68879,tracks/cc-by/skye-jordan-binding-curse.mp3,d50d0b6a65e3defcc49c37dce67566c13082486bc996235376080a128430ee5b,,,"""Binding Curse"" by Skye Jordan
 https://ccmixter.org/files/SkyeJordan/68879
 Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
-Contains ""2024 07 03 bouzouki 02"" by Morusque, CC BY 4.0: https://ccmixter.org/files/Nurykabe/68594",
+Contains ""2024 07 03 bouzouki 02"" by Morusque, CC BY 4.0: https://ccmixter.org/files/Nurykabe/68594",,hosted
 I'm Not Afraid With Lucifer's Whispers,Skye Jordan,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,03:34,ccMixter,https://ccmixter.org/files/SkyeJordan/68354,tracks/cc-by/skye-jordan-im-not-afraid-with-lucifers-whispers.mp3,5af23345c610baefc5d027da6970ce28ca20b372b6a5198b3b66ed5a25a2e078,,,"""I'm Not Afraid With Lucifer's Whispers"" by Skye Jordan
 https://ccmixter.org/files/SkyeJordan/68354
-Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",,hosted
 Red Eyed Beast,Skye Jordan,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:35,ccMixter,https://ccmixter.org/files/SkyeJordan/64884,tracks/cc-by/skye-jordan-red-eyed-beast.mp3,c4d215bcfaa8fa7ec02629689862c9142c216354139224ba839858f097f02c1c,,,"""Red Eyed Beast"" by Skye Jordan
 https://ccmixter.org/files/SkyeJordan/64884
-Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/","The artist planned a Spotify release, so a Content ID claim is possible."
+Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/","The artist planned a Spotify release, so a Content ID claim is possible.",hosted
 Santa's Fright Night,Skye Jordan,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,03:00,ccMixter,https://ccmixter.org/files/SkyeJordan/65788,tracks/cc-by/skye-jordan-santas-fright-night.mp3,2353f1c7b967d69fed2c75244dda5f065e05879d4b0b2ef6615f803aebd42a65,,,"""Santa's Fright Night"" by Skye Jordan
 https://ccmixter.org/files/SkyeJordan/65788
-Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",,hosted
 Shadows in the Noise,Skye Jordan,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,02:17,ccMixter,https://ccmixter.org/files/SkyeJordan/69116,tracks/cc-by/skye-jordan-shadows-in-the-noise.mp3,840f3ce9f725393647e5d3c2c6a74180f54654731d21fe504baaceb297b7abc8,,,"""Shadows in the Noise"" by Skye Jordan
 https://ccmixter.org/files/SkyeJordan/69116
-Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",,hosted
 South Side Jingle Bells,Skye Jordan,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,01:41,ccMixter,https://ccmixter.org/files/SkyeJordan/69196,tracks/cc-by/skye-jordan-south-side-jingle-bells.mp3,163951875c9c7d367d27d73a0cf06785fdd37f490a3486204edc07bff09d314e,,,"""South Side Jingle Bells"" by Skye Jordan
 https://ccmixter.org/files/SkyeJordan/69196
-Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",,hosted
+$AUCED UP,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:02,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-sauced-up.mp3,45bfd92b8b331b8b3f3937c6d6106da9cc359c7c7440fc709d559fe779424147,,,"""$AUCED UP"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the Singles set.,hosted
+$IN FOR ME,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,01:47,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-sin-for-me.mp3,70f0ac22a2094ab211205c0bd3c8bbea92a02ea69324369dddf1c21623861892,,,"""$IN FOR ME"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the Singles set.,hosted
+21 NIGHTS,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,03:03,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-21-nights.mp3,729184f8ab411f9878830ef78af3ce9c0856b57fe6a94ce0f6ab64a9cd3c686b,,,"""21 NIGHTS"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the X set.,hosted
+4.20 AM,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:18,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-4-20-am.mp3,5fb00070ee10f7fe4f69f3721c084d14788d6033c4342123ece58cd64e1c8ea7,,,"""4.20 AM"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the X set.,hosted
+666 blunt$,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,03:46,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-666-blunts.mp3,7c656120695658eff0307c3081a2368fdb44a2c664fa0b3b442f2e85fbeeda81,,,"""666 blunt$"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the MISFIT set.,hosted
+Babylon Master,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:21,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-babylon-master.mp3,6a55395a5a047fdc8e10ce9b5535fd5a3b4bdd65947bd95952614d22e9733a8f,,,"""Babylon Master"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the GBAG YA GOD set.,hosted
+BAD HOES MIX V2,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,01:22,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-bad-hoes-mix-v2.mp3,af9a143423c8e9497a3047f77cdaa82bdfeec6fd450252ab889fa9038b8e1cbb,,,"""BAD HOES MIX V2"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the GBAG YA GOD set.,hosted
+C'MON PLAYA,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:58,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-cmon-playa.mp3,11e3bdb12edbdb80026ae2f69d8ee24d7d13bd4584d39a9776f63aff866c6113,,,"""C'MON PLAYA"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the SEMI-AUTO set.,hosted
+Death To My Desires,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,01:45,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-death-to-my-desires.mp3,5e32fa742cca6417136ef7c0cdf9ef61a96007627a32e09b60cf460c832af66d,,,"""Death To My Desires"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the MISFIT set.,hosted
+DreamWalk,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:24,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-dreamwalk.mp3,936fca1aef3e24f81e710194f03ea42649f8c5ec42d67bd4e8a6cbc1cf3e7c8d,,,"""DreamWalk"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the MISFIT set.,hosted
+DYI,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,01:33,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-dyi.mp3,069b9b834bd40a8468d399c50c40c50cbe90be05a403b7051ae554284b755693,,,"""DYI"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the X set.,hosted
+Ego,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:30,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-ego.mp3,1cdcaed00fcea601a503cf177cae393990b7b6775d0ed9d1d0f763a28e1a0faf,,,"""Ego"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the MISFIT set.,hosted
+FATE,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,01:18,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-fate.mp3,cd9ca075f06951f73e4a52c832e2a738999bfc45960d1cfc028d15d6a2d5f765,,,"""FATE"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the X set.,hosted
+GRACE,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,03:10,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-grace.mp3,7dbf72cc9846d1a187d13811ebcfcb0adcf3e2e3fe7938f21e1a53aa844734ae,,,"""GRACE"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the X set.,hosted
+High As Fuck,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,01:48,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-high-as-fuck.mp3,82732f0a98d9e216e8e049021e534ee7c91365d8013755926db7e2dbc6ae0cb5,,,"""High As Fuck"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the MISFIT set.,hosted
+JUNGLE,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,01:52,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-jungle.mp3,5e6f8b418489a7ed6f3f4df997b7e62ade193e2b65bc224b5c7fc34483a43b61,,,"""JUNGLE"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the Singles set.,hosted
+li!l (Mxdz x YIOKKI),Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,01:15,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-li-l-master-mxdz-x-yiokki.mp3,834085f191c5774a484da22ba1c5d790f2b1fa2fc60ee9734bd5b83e3833d0bd,,,"""li!l (Mxdz x YIOKKI)"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the Singles set.,hosted
+"Living to die, dying to live",Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:08,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-living-to-die-dying-to-live.mp3,fdc9689c7fbb3f906bebaa22a5201db64a5707269b94ac53f6834ec4db3782c9,,,"""Living to die, dying to live"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the MISFIT set.,hosted
+LO$T,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,00:57,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-lost.mp3,7c2c5e1cca49c48069e25e861a901047d05bb273f4e04df88e62f1c67a8dfa36,,,"""LO$T"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the GBAG YA GOD set.,hosted
+Love Hurts,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:51,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-love-hurts.mp3,25ec72b7ac80393560ddce01d8716279c1377f72afa8cb3c6ba93956dbedda05,,,"""Love Hurts"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the MISFIT set.,hosted
+LUNACY,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,01:39,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-lunacy.mp3,893db16636b065c124562bf650a8e91361ef6a9a049d57e169a727814efefd5b,,,"""LUNACY"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the GBAG YA GOD set.,hosted
+MELODIC SECOND PREMIX,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:08,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-melodic-second-premix.mp3,d65da19fc7d7b7c62397852a776c08470ed848ec954a506e714360b7e6c9ec3c,,,"""MELODIC SECOND PREMIX"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the Singles set.,hosted
+MIDNIGHT 2,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:08,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-midnight-2.mp3,67f71c766fe265eaa7defe99079aadd25cf54526ceb69cb9acf20e194020222c,,,"""MIDNIGHT 2"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the X set.,hosted
+Misfit,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,01:38,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-misfit.mp3,56cbdb5c64c24d2fed98c5673a53f0159a9ed677ede17f9dd81efa55f76ec879,,,"""Misfit"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the MISFIT set.,hosted
+Miyako Akumar,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:50,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-miyako-akumar.mp3,a930f83be681a0848a9981cfeff2af91d82f147bdb75ebd97b9ac6d1cc9d0f1c,,,"""Miyako Akumar"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the MISFIT set.,hosted
+MOSTIFF 2,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,01:17,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-mostiff-2.mp3,46572dc70032bdd8eb76fb71952a4b23b68b8587b6209da7948028494daac7fc,,,"""MOSTIFF 2"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the X set.,hosted
+My Hollow Heart is stained By My Sins,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,04:48,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-my-hollow-heart-is-stained-by-my-sins.mp3,63e7ed7133e982385476426ca241c9f04051b2ce61528166ed16cd262c4b1e33,,,"""My Hollow Heart is stained By My Sins"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the MISFIT set.,hosted
+MY WORLD,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:33,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-my-world.mp3,b0856eb4b07fa44e3ad8d192901278a32b15408ba74f738c6a72d6f38c9ae1ba,,,"""MY WORLD"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the GBAG YA GOD set.,hosted
+NIGHTS,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:35,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-nights.mp3,a36a343cc2367324a41e5bc4563f9c337e9a68c6b4f9aa49c16b62e181e8cbe8,,,"""NIGHTS"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the X set.,hosted
+Ohh Lord Master,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,04:13,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-ohh-lord-master.mp3,ad33e2bfc29030da0323d0e2faab23453043eec6150dd4a902d47f2e19025f52,,,"""Ohh Lord Master"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the SEMI-AUTO set.,hosted
+PHONK SERIES 4,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,03:22,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-phonk-series-4.mp3,a5a74273d01f5826ab1540629a8e26ffe665525e6757ff34517d520173ea5ed3,,,"""PHONK SERIES 4"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the SEMI-AUTO set.,hosted
+PRO MODE,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,01:39,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-pro-mode.mp3,3e7f99e9b7b777864b722a542d75436f820f7050ac1e16b5ad9130a3e9a53861,,,"""PRO MODE"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the X set.,hosted
+Run It,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:19,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-run-it.mp3,6ef81dc46b23aa67c8aac1d5e0f4843710409da81d6fa69bfbfee4edf685d7ef,,,"""Run It"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the MISFIT set.,hosted
+SKRRT,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:31,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-skrrt.mp3,f230d94feafb496dff760e0c532e2938f0a40f053770cfb626c235d245df6118,,,"""SKRRT"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the Singles set.,hosted
+sky,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,01:12,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-sky.mp3,2445f5cd5317c31ba226e3251efbf1a54cf229f83e625b7debde97e7a332b6f5,,,"""sky"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the X set.,hosted
+Sounds of the Silent black widow,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,03:37,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-sounds-of-the-silent-black-widow.mp3,e330a81898cac333322e20bfcf08985ce1e1353d354f22cdd0e6db8ed64e1f47,,,"""Sounds of the Silent black widow"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the MISFIT set.,hosted
+"Stoned, Above The clouds",Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,03:27,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-stoned-above-the-clouds.mp3,160641accdf3756f4cfd2ced9845b8c08a85fb7fa9c80a1aaf6c6bd7134c5ee2,,,"""Stoned, Above The clouds"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the MISFIT set.,hosted
+SWIRL,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,03:37,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-swirl.mp3,be5bd42e8358ab7fb600490765bd9de7a17451133bd4deb6510e6bd69a73753c,,,"""SWIRL"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the SEMI-AUTO set.,hosted
+SWITCHIN UP,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:13,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-switchin-up.mp3,e4408224670f0ff0f087dcfcfe70ed19a10b8dd3a33e89df0ac1e6e9cf468975,,,"""SWITCHIN UP"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the GBAG YA GOD set.,hosted
+The Last Fragment of My Soul,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:00,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-the-last-fragment-of-my-soul.mp3,074ad337bd4ca5945f1c75aaf44a16d57b791d75f38d81ff1e39a9d842422c6c,,,"""The Last Fragment of My Soul"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the MISFIT set.,hosted
+trap 3,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:20,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-trap-3.mp3,706325eb19cb981c7d8ba0262a7e7439afa979b28a32ad8ebc8ef2504cbcc7a4,,,"""trap 3"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the Singles set.,hosted
+UZI,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:05,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-uzi.mp3,6fceaa8f79100ccbcd1339dbf13aa195def01c9d58782db67f86b048675b0541,,,"""UZI"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the Singles set.,hosted
+Visions from The Tunnel,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,04:37,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-visions-from-the-tunnel.mp3,13b979eaae834faeddc96f2d046f0972cb9c71e2851ff64426f66fb0189b0b93,,,"""Visions from The Tunnel"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the MISFIT set.,hosted
+X SQUAD,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:35,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-x-squad.mp3,d4749e79fb32cae0af5d8af92fbdc8fc863983174e885295871a4cf459ebebed,,,"""X SQUAD"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the X set.,hosted
+YOURBXTCHSAYSIGOHARD,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,01:02,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-yourbxtchsaysigohard.mp3,1f2e7ed940547d8611481a367a231ed1a18583bde0d3ac41b365934f5f08c739,,,"""YOURBXTCHSAYSIGOHARD"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the X set.,hosted
+Yung Lord From The City of Horrors,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,05:22,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-yung-lord-from-the-city-of-horrors.mp3,7156628fe1b5943ec01bbf68b4fb5c8eee43ebdafb2936dbc9a06db9f6841ae6,,,"""Yung Lord From The City of Horrors"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the MISFIT set.,hosted
+Yung Yiokkiiiiiiii,Yiokki,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:22,"archive.org, artist upload",https://archive.org/details/neon-haze-album-cover,tracks/cc-by-sa/yiokki-yung-yiokkiiiiiiii.mp3,4f5b78503fa092f95e596e30e43f73e511964f3019feb5cf10d9e1d1cd5db4aa,,,"""Yung Yiokkiiiiiiii"" by Yiokki
+https://archive.org/details/neon-haze-album-cover
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",From the SEMI-AUTO set.,hosted
+AMNESIAC DRIVER,YUNGSEPPUKUMANE x STXNCXBOY,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,04:18,"archive.org, artist upload",https://archive.org/details/amnesiac-driver,tracks/cc-by-sa/yungseppukumane-x-stxncxboy-amnesiac-driver.mp3,01994b2d2b41686955d56173bbdfff1971a63ca856b60d3eeaf53a8f4fa22d19,,,"""AMNESIAC DRIVER"" by YUNGSEPPUKUMANE x STXNCXBOY
+https://archive.org/details/amnesiac-driver
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",,hosted
+CRUISE WHILE MEETING,YUNGSEPPUKUMANE x STXNCXBOY,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,03:26,"archive.org, artist upload",https://archive.org/details/amnesiac-driver,tracks/cc-by-sa/yungseppukumane-x-stxncxboy-cruise-while-meeting.mp3,6968c7e8e1485d447d22afc685a6ae64264cb4b85091f555c30d11999c7a76c1,,,"""CRUISE WHILE MEETING"" by YUNGSEPPUKUMANE x STXNCXBOY
+https://archive.org/details/amnesiac-driver
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",,hosted
+DEATH OF CRUISER,YUNGSEPPUKUMANE x STXNCXBOY,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,00:38,"archive.org, artist upload",https://archive.org/details/amnesiac-driver,tracks/cc-by-sa/yungseppukumane-x-stxncxboy-death-of-cruiser.mp3,d9f6ff9536ddf1197d82619056dbdc813d51ef4e9468105086bbf85cebadb147,,,"""DEATH OF CRUISER"" by YUNGSEPPUKUMANE x STXNCXBOY
+https://archive.org/details/amnesiac-driver
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",,hosted
+DEVIL’S CRUEL VENGEANCE,YUNGSEPPUKUMANE x STXNCXBOY,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,03:37,"archive.org, artist upload",https://archive.org/details/amnesiac-driver,tracks/cc-by-sa/yungseppukumane-x-stxncxboy-devils-cruel-vengeance.mp3,1906ec9a48c8226ab767900f82416e8eaf3b526e3bc0f3b2c2d60f9ef1f3e1bf,,,"""DEVIL’S CRUEL VENGEANCE"" by YUNGSEPPUKUMANE x STXNCXBOY
+https://archive.org/details/amnesiac-driver
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",,hosted
+t4k3 d0p3,DJ HU15051,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,02:22,Free Music Archive,https://freemusicarchive.org/music/dj-hu15051/free-phonk/dj-hu15051-t4k3-d0p3/,,,,,"""t4k3 d0p3"" by DJ HU15051
+https://freemusicarchive.org/music/dj-hu15051/free-phonk/dj-hu15051-t4k3-d0p3/
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",,fma
+phonk,DJ Plasmastick,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,,Free Music Archive,https://freemusicarchive.org/music/dj-plasmastick/single/phonk/,,,,,"""phonk"" by DJ Plasmastick
+https://freemusicarchive.org/music/dj-plasmastick/single/phonk/
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",,fma
+PHONK NIGHT,DJ Plasmastick,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,,Free Music Archive,https://freemusicarchive.org/music/dj-plasmastick/single/phonk-night/,,,,,"""PHONK NIGHT"" by DJ Plasmastick
+https://freemusicarchive.org/music/dj-plasmastick/single/phonk-night/
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",,fma
+PIANOSTYLE PHONK!,DJ Plasmastick,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,,Free Music Archive,https://freemusicarchive.org/music/dj-plasmastick/single/plasmastick-pianostyle-phonkmp3/,,,,,"""PIANOSTYLE PHONK!"" by DJ Plasmastick
+https://freemusicarchive.org/music/dj-plasmastick/single/plasmastick-pianostyle-phonkmp3/
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",,fma
+ONLY HUMAN,HoliznaCC0,CC0 1.0,https://creativecommons.org/publicdomain/zero/1.0/,03:55,Free Music Archive,https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/only-human/,,,,,,,fma
+Pantheon,HoliznaCC0,CC0 1.0,https://creativecommons.org/publicdomain/zero/1.0/,03:12,Free Music Archive,https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/pantheon/,,,,,,,fma
+Phonk ish,HoliznaCC0,CC0 1.0,https://creativecommons.org/publicdomain/zero/1.0/,02:25,Free Music Archive,https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/phonk-ish/,,,,,,,fma
+Phonk Remix,HoliznaCC0,CC0 1.0,https://creativecommons.org/publicdomain/zero/1.0/,02:49,Free Music Archive,https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/phonk-remix/,,,,,,,fma
+Re Adusjtment,HoliznaCC0,CC0 1.0,https://creativecommons.org/publicdomain/zero/1.0/,04:02,Free Music Archive,https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/re-adusjtment/,,,,,,,fma
+Phonk Time,Play House,CC0 1.0,https://creativecommons.org/publicdomain/zero/1.0/,,Free Music Archive,https://freemusicarchive.org/music/play-house/single/phonk-time/,,,,,,"The same track title is on Jamendo under a non-commercial, no-derivatives licence. The CC0 offer is the one on the linked page.",fma
+Nightmare (Atmospheric Hip-Hop-Phonk),Alexi Action,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:37,Wikimedia Commons,https://commons.wikimedia.org/wiki/File:Alexi_Action_-_Nightmare_%28Atmospheric_Hip-Hop-Phonk%29.ogg,,,,,"""Nightmare (Atmospheric Hip-Hop-Phonk)"" by Alexi Action
+https://commons.wikimedia.org/wiki/File:Alexi_Action_-_Nightmare_%28Atmospheric_Hip-Hop-Phonk%29.ogg
+Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",Commons has not reviewed this licence yet. Check the source link on the page before a big project.,commons
+Passion (Atmosphere Phonk),Alexi Action,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:52,Wikimedia Commons,https://commons.wikimedia.org/wiki/File:Alexi_Action_-_Passion_%28Atmosphere_Phonk%29.opus,,,,,"""Passion (Atmosphere Phonk)"" by Alexi Action
+https://commons.wikimedia.org/wiki/File:Alexi_Action_-_Passion_%28Atmosphere_Phonk%29.opus
+Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",Commons has not reviewed this licence yet. Check the source link on the page before a big project.,commons
+Negative (Phonk House),"Alexi Action, Dedpled",CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:16,Wikimedia Commons,https://commons.wikimedia.org/wiki/File:Alexi_Action%2C_Dedpled_-_Negative_%28Phonk_House%29.opus,,,,,"""Negative (Phonk House)"" by Alexi Action, Dedpled
+https://commons.wikimedia.org/wiki/File:Alexi_Action%2C_Dedpled_-_Negative_%28Phonk_House%29.opus
+Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",Commons has not reviewed this licence yet. Check the source link on the page before a big project.,commons
+gruwpad zrobił phonka,Azoniasty 220,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,02:37,Wikimedia Commons,https://commons.wikimedia.org/wiki/File:W_ko%C5%84cu_si%C4%99_uda%C5%82o%21_gruwpad_zrobi%C5%82_phonka%21.wav,,,,,"""gruwpad zrobił phonka"" by Azoniasty 220
+https://commons.wikimedia.org/wiki/File:W_ko%C5%84cu_si%C4%99_uda%C5%82o%21_gruwpad_zrobi%C5%82_phonka%21.wav
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",Uploaded by its maker.,commons
+night aesthetics,C152,CC BY-SA 3.0,https://creativecommons.org/licenses/by-sa/3.0/,02:42,Wikimedia Commons,https://commons.wikimedia.org/wiki/File:C152_-_night_aesthetics.opus,,,,,"""night aesthetics"" by C152
+https://commons.wikimedia.org/wiki/File:C152_-_night_aesthetics.opus
+Licensed under CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/",Commons has not reviewed this licence yet. Check the source link on the page before a big project.,commons
+Mete Brasa (Brazilian Funk),"Emerel Gray, Alexi Action",CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:03,Wikimedia Commons,https://commons.wikimedia.org/wiki/File:Emerel_Gray%2C_Alexi_Action_-_Mete_Brasa_%28Brazilian_Funk%29.opus,,,,,"""Mete Brasa (Brazilian Funk)"" by Emerel Gray, Alexi Action
+https://commons.wikimedia.org/wiki/File:Emerel_Gray%2C_Alexi_Action_-_Mete_Brasa_%28Brazilian_Funk%29.opus
+Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",Commons has not reviewed this licence yet. Check the source link on the page before a big project.,commons
+Kick Me,"Infraction, Alexi Action, Dedpled",CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:18,Wikimedia Commons,https://commons.wikimedia.org/wiki/File:Infraction%2C_Alexi_Action%2C_Dedpled_-_Kick_Me.opus,,,,,"""Kick Me"" by Infraction, Alexi Action, Dedpled
+https://commons.wikimedia.org/wiki/File:Infraction%2C_Alexi_Action%2C_Dedpled_-_Kick_Me.opus
+Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",Commons has not reviewed this licence yet. Check the source link on the page before a big project.,commons
+Inferno (Brazilian Funk Sport),"Infraction, Emerel Gray",CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,01:44,Wikimedia Commons,https://commons.wikimedia.org/wiki/File:Infraction%2C_Emerel_Gray_-_Inferno_%28Brazilian_Funk_Sport%29.ogg,,,,,"""Inferno (Brazilian Funk Sport)"" by Infraction, Emerel Gray
+https://commons.wikimedia.org/wiki/File:Infraction%2C_Emerel_Gray_-_Inferno_%28Brazilian_Funk_Sport%29.ogg
+Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",Commons has not reviewed this licence yet. Check the source link on the page before a big project.,commons
+Krush Me (Phonk Krushfunk),"KRSHMVRK1, Alexi Action",CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,01:51,Wikimedia Commons,https://commons.wikimedia.org/wiki/File:KRSHMVRK1%2C_Alexi_Action_-_Krush_Me_%28Phonk_Krushfunk%29.opus,,,,,"""Krush Me (Phonk Krushfunk)"" by KRSHMVRK1, Alexi Action
+https://commons.wikimedia.org/wiki/File:KRSHMVRK1%2C_Alexi_Action_-_Krush_Me_%28Phonk_Krushfunk%29.opus
+Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",Commons has not reviewed this licence yet. Check the source link on the page before a big project.,commons
+Ufo (Krushfunk Phonk),"KRSHMVRK1, Alexi Action",CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,04:29,Wikimedia Commons,https://commons.wikimedia.org/wiki/File:KRSHMVRK1%2C_Alexi_Action_-_Ufo_%28Krushfunk_Phonk%29.opus,,,,,"""Ufo (Krushfunk Phonk)"" by KRSHMVRK1, Alexi Action
+https://commons.wikimedia.org/wiki/File:KRSHMVRK1%2C_Alexi_Action_-_Ufo_%28Krushfunk_Phonk%29.opus
+Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",Commons has not reviewed this licence yet. Check the source link on the page before a big project.,commons
+Dream,Tanish Kshatriya (UnKnownrNone),CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,01:15,Wikimedia Commons,https://commons.wikimedia.org/wiki/File:Dream_By_Tanish_Kshatriya_aka_UnKnowrNone.wav,,,,,"""Dream"" by Tanish Kshatriya (UnKnownrNone)
+https://commons.wikimedia.org/wiki/File:Dream_By_Tanish_Kshatriya_aka_UnKnowrNone.wav
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",Uploaded by its maker.,commons
+Drift Phonk Beat By JH,Johnnie_Holiday,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,00:51,Freesound,https://freesound.org/people/Johnnie_Holiday/sounds/704714,,,,,"""Drift Phonk Beat By JH"" by Johnnie_Holiday
+https://freesound.org/people/Johnnie_Holiday/sounds/704714
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",,freesound
+Phonk Song [preview],Seth_Makes_Sounds,CC0 1.0,https://creativecommons.org/publicdomain/zero/1.0/,01:21,Freesound,https://freesound.org/people/Seth_Makes_Sounds/sounds/704410,,,,,,,freesound
 Ascend,Alex-Productions,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:30,free-stock-music.com,https://www.free-stock-music.com/alex-productions-ascend.html,,,126,"cool, angry, energetic","Ascend by Alex-Productions | https://onsound.eu/
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/","The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",fsm
 Ascend (fast version),Alex-Productions,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:16,free-stock-music.com,https://www.free-stock-music.com/alex-productions-ascend-fast-version.html,,,139,"cool, angry, energetic","Ascend (fast version) by Alex-Productions | https://onsound.eu/
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/","The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",fsm
 Badly,Alex-Productions,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,01:21,free-stock-music.com,https://www.free-stock-music.com/alex-productions-badly.html,,,132,"energetic, cool, action, sporty","Badly by Alex-Productions | https://onsound.eu/
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/","The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",fsm
 Brazilian Phonk,Alex-Productions,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,01:32,free-stock-music.com,https://www.free-stock-music.com/alex-productions-brazilian-phonk.html,,,122,"dark, energetic","Brazilian Phonk by Alex-Productions | https://onsound.eu/
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/","The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",fsm
 DARKNESS,Alex-Productions,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:31,free-stock-music.com,https://www.free-stock-music.com/alex-productions-dark-trap-darkness.html,,,75,"dark, criminal, cool","DARKNESS by Alex-Productions | https://onsound.eu/
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/","The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",fsm
 Demons,Alex-Productions,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,01:27,free-stock-music.com,https://www.free-stock-music.com/alex-productions-demons.html,,,122,"angry, energetic","Demons by Alex-Productions | https://onsound.eu/
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/","The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",fsm
 Demons (Slowed Version),Alex-Productions,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,01:46,free-stock-music.com,https://www.free-stock-music.com/alex-productions-demons-slowed-version.html,,,100,"driving, moody, dark","Demons (Slowed Version) by Alex-Productions | https://onsound.eu/
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/","The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",fsm
 Fury,Alex-Productions,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:33,free-stock-music.com,https://www.free-stock-music.com/alex-productions-fury.html,,,125,"angry, energetic, dark, action","Fury by Alex-Productions | https://onsound.eu/
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/","The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",fsm
 Last Call,Alex-Productions,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:25,free-stock-music.com,https://www.free-stock-music.com/alex-productions-last-call.html,,,112,"angry, energetic, dark","Last Call by Alex-Productions | https://onsound.eu/
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/","The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",fsm
 Metaphonk,Alex-Productions,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,01:52,free-stock-music.com,https://www.free-stock-music.com/alex-productions-metaphonk.html,,,150,"angry, energetic, dark","Metaphonk by Alex-Productions | https://onsound.eu/
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/","The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",fsm
 Night Drive,Alex-Productions,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:46,free-stock-music.com,https://www.free-stock-music.com/alex-productions-night-drive.html,,,122,"nostalgic, uplifting, energetic","Night Drive by Alex-Productions | https://onsound.eu/
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/","The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",fsm
 Night Drive (Slowed),Alex-Productions,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,03:12,free-stock-music.com,https://www.free-stock-music.com/alex-productions-night-drive-slowed.html,,,106,"nostalgic, driving","Night Drive (Slowed) by Alex-Productions | https://onsound.eu/
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/","The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",fsm
 Phonk Execution,Alex-Productions,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:06,free-stock-music.com,https://www.free-stock-music.com/alex-productions-phonk-execution.html,,,128,"energetic, intense, driving","Phonk Execution by Alex-Productions | https://onsound.eu/
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/","The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",fsm
 SLAY,Alex-Productions,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,01:54,free-stock-music.com,https://www.free-stock-music.com/alex-productions-slay.html,,,125,"energetic, angry, action","SLAY by Alex-Productions | https://onsound.eu/
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/","The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",fsm
 Slay (Sped Up),Alex-Productions,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,01:51,free-stock-music.com,https://www.free-stock-music.com/alex-productions-slay-sped-up.html,,,128,energetic,"Slay (Sped Up) by Alex-Productions | https://onsound.eu/
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
-t4k3 d0p3,DJ HU15051,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,02:22,Free Music Archive,https://freemusicarchive.org/music/dj-hu15051/free-phonk/dj-hu15051-t4k3-d0p3/,,,,,"""t4k3 d0p3"" by DJ HU15051
-https://freemusicarchive.org/music/dj-hu15051/free-phonk/dj-hu15051-t4k3-d0p3/
-Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+https://creativecommons.org/licenses/by/3.0/","The artist posts some of these tracks elsewhere under a non-commercial licence. The CC BY offer is the one on the linked page, so keep a screenshot of it.",fsm
 Sushi,Flanzen,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:29,free-stock-music.com,https://www.free-stock-music.com/flanzen-sushi.html,,,105,"dark, criminal, cool","Sushi by Flanzen | https://soundcloud.com/flanzen
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/",,fsm
 Acceleration,FSM Team,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,03:25,free-stock-music.com,https://www.free-stock-music.com/fsm-team-acceleration.html,,,154,"dark, angry, driving, energetic","Acceleration by FSM Team | https://www.free-stock-music.com/artist.fsm-team.html
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 4.0
-https://creativecommons.org/licenses/by/4.0/",The site lists this track as not registered in Content ID.
+https://creativecommons.org/licenses/by/4.0/",The site lists this track as not registered in Content ID.,fsm
 Ghost,FSM Team,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,03:07,free-stock-music.com,https://www.free-stock-music.com/fsm-team-ghost.html,,,85,"mysterious, dark, criminal","Ghost by FSM Team | https://www.free-stock-music.com/artist.fsm-team.html
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 4.0
-https://creativecommons.org/licenses/by/4.0/",The site lists this track as not registered in Content ID.
+https://creativecommons.org/licenses/by/4.0/",The site lists this track as not registered in Content ID.,fsm
 Moonlit,FSM Team,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,03:55,free-stock-music.com,https://www.free-stock-music.com/fsm-team-moonlit.html,,,130,"mysterious, moody, cool, driving","Moonlit by FSM Team | https://www.free-stock-music.com/artist.fsm-team.html
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 4.0
-https://creativecommons.org/licenses/by/4.0/",The site lists this track as not registered in Content ID.
+https://creativecommons.org/licenses/by/4.0/",The site lists this track as not registered in Content ID.,fsm
 Moonlit (Phonk Loop),FSM Team,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,01:58,free-stock-music.com,https://www.free-stock-music.com/fsm-team-moonlit-loop.html,,,130,"mysterious, driving, cool, strange","Moonlit (Phonk Loop) by FSM Team | https://www.free-stock-music.com/artist.fsm-team.html
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 4.0
-https://creativecommons.org/licenses/by/4.0/",The site lists this track as not registered in Content ID.
-ONLY HUMAN,HoliznaCC0,CC0 1.0,https://creativecommons.org/publicdomain/zero/1.0/,03:55,Free Music Archive,https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/only-human/,,,,,,
-Pantheon,HoliznaCC0,CC0 1.0,https://creativecommons.org/publicdomain/zero/1.0/,03:12,Free Music Archive,https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/pantheon/,,,,,,
-Phonk ish,HoliznaCC0,CC0 1.0,https://creativecommons.org/publicdomain/zero/1.0/,02:25,Free Music Archive,https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/phonk-ish/,,,,,,
-Phonk Remix,HoliznaCC0,CC0 1.0,https://creativecommons.org/publicdomain/zero/1.0/,02:49,Free Music Archive,https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/phonk-remix/,,,,,,
-Re Adusjtment,HoliznaCC0,CC0 1.0,https://creativecommons.org/publicdomain/zero/1.0/,04:02,Free Music Archive,https://freemusicarchive.org/music/holiznacc0/phonk-aura-farming/re-adusjtment/,,,,,,
+https://creativecommons.org/licenses/by/4.0/",The site lists this track as not registered in Content ID.,fsm
 N e k o,ikkun (ex. Barradeen),CC BY-SA 3.0,https://creativecommons.org/licenses/by-sa/3.0/,02:39,free-stock-music.com,https://www.free-stock-music.com/barradeen-neko.html,,,120,"dark, moody","N e k o by ikkun (ex. Barradeen) | https://soundcloud.com/ikkunwastaken
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY-SA 3.0
-https://creativecommons.org/licenses/by-sa/3.0/",
+https://creativecommons.org/licenses/by-sa/3.0/",,fsm
 Fear,MAITTRE,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,04:01,free-stock-music.com,https://www.free-stock-music.com/maittre-fear.html,,,70,"dark, criminal","Fear by MAITTRE | https://www.youtube.com/c/maittreofficial
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/",,fsm
 Illusion,MAITTRE,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:30,free-stock-music.com,https://www.free-stock-music.com/maittre-illusion.html,,,140,"dark, energetic","Illusion by MAITTRE | https://www.youtube.com/c/maittreofficial
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/",,fsm
 Phxntxm,Mehul Choudhary,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:13,free-stock-music.com,https://www.free-stock-music.com/mehul-choudhary-phxntxm.html,,,135,"dark, moody","Phxntxm by Mehul Choudhary | https://soundcloud.com/mehulchoudhary
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/",,fsm
 Don’t Loose,Nettson,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,03:23,free-stock-music.com,https://www.free-stock-music.com/nettson-dont-loose.html,,,72,"dark, criminal, cool","Don’t Loose by Nettson | https://soundcloud.com/nettson
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/",,fsm
 Ambush,Pratzapp & Aadhithya,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:36,free-stock-music.com,https://www.free-stock-music.com/pratzapp-aadhithya-ambush.html,,,70,"dark, criminal, moody","Ambush by Pratzapp & Aadhithya | https://soundcloud.com/pratzapp
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/",,fsm
 absolve,Rexlambo,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:02,free-stock-music.com,https://www.free-stock-music.com/rexlambo-absolve.html,,,127,emotional,"absolve by Rexlambo | https://soundcloud.com/rexlambo
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/",,fsm
 broken,Rexlambo,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:28,free-stock-music.com,https://www.free-stock-music.com/rexlambo-broken.html,,,134,"emotional, melancholic, dark, moody","broken by Rexlambo | https://soundcloud.com/rexlambo
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/",,fsm
 cycle,Rexlambo,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:24,free-stock-music.com,https://www.free-stock-music.com/rexlambo-cycle.html,,,75,emotional,"cycle by Rexlambo | https://soundcloud.com/rexlambo
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/",,fsm
 flying love,Rexlambo,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:31,free-stock-music.com,https://www.free-stock-music.com/rexlambo-flying-love.html,,,65,"sad, emotional, melancholic","flying love by Rexlambo | https://soundcloud.com/rexlambo
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/",,fsm
 incident,Rexlambo,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:35,free-stock-music.com,https://www.free-stock-music.com/rexlambo-incident.html,,,75,"mysterious, dark, criminal","incident by Rexlambo | https://soundcloud.com/rexlambo
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/",,fsm
 no chance,Rexlambo,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:51,free-stock-music.com,https://www.free-stock-music.com/rexlambo-no-chance.html,,,137,"emotional, sad","no chance by Rexlambo | https://soundcloud.com/rexlambo
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/",,fsm
 rainy flower,Rexlambo,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:31,free-stock-music.com,https://www.free-stock-music.com/rexlambo-rainy-flower.html,,,85,"emotional, cool, nostalgic","rainy flower by Rexlambo | https://soundcloud.com/rexlambo
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/",,fsm
 two hearts,Rexlambo,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:14,free-stock-music.com,https://www.free-stock-music.com/rexlambo-two-hearts.html,,,130,"emotional, pensive, nostalgic, melancholic","two hearts by Rexlambo | https://soundcloud.com/rexlambo
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/",,fsm
 Massive,VTEMO,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:01,free-stock-music.com,https://www.free-stock-music.com/vtemo-massive.html,,,110,"energetic, epic, motivational","Massive by VTEMO | https://onsound.eu
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/",,fsm
 Dark Web,yoitrax,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:26,free-stock-music.com,https://www.free-stock-music.com/yoitrax-dark-web.html,,,95,"dark, mysterious, criminal, moody","Dark Web by yoitrax | https://soundcloud.com/yoitrax
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/",,fsm
 Desert,yoitrax,CC BY 3.0,https://creativecommons.org/licenses/by/3.0/,02:17,free-stock-music.com,https://www.free-stock-music.com/yoitrax-desert.html,,,140,"dark, mysterious","Desert by yoitrax | https://soundcloud.com/yoitrax
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 3.0
-https://creativecommons.org/licenses/by/3.0/",
+https://creativecommons.org/licenses/by/3.0/",,fsm
 Zim,Yuey,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/,02:27,free-stock-music.com,https://www.free-stock-music.com/yuey-zim.html,,,72,"cool, dark, criminal, pensive","Zim by Yuey | https://soundcloud.com/yueyonthebeat
 Royalty Free Music by https://www.free-stock-music.com
 Creative Commons CC BY 4.0
-https://creativecommons.org/licenses/by/4.0/",
+https://creativecommons.org/licenses/by/4.0/",,fsm
+GODSLAYER,1$K1,NCS usage policy,https://ncs.io/usage-policy,01:32,NCS,https://ncs.io/godslayer,,,137,"phonk, dark","Song: 1$K1 - GODSLAYER [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/godslayer",,ncs
+DANGEROUS,ANGELPLAYA,NCS usage policy,https://ncs.io/usage-policy,02:46,NCS,https://ncs.io/dangerous,,,147,"phonk, heavy","Song: ANGELPLAYA - DANGEROUS [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/dangerous",,ncs
+LET THEM HAVE IT,ANGELPLAYA,NCS usage policy,https://ncs.io/usage-policy,02:20,NCS,https://ncs.io/letthemhaveit,,,117,"phonk, dark","Song: ANGELPLAYA - LET THEM HAVE IT [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/letthemhaveit",,ncs
+PLAYAS NEVER DIE,ANGELPLAYA,NCS usage policy,https://ncs.io/usage-policy,02:30,NCS,https://ncs.io/playasneverdie,,,155,"phonk, heavy","Song: ANGELPLAYA - PLAYAS NEVER DIE [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/playasneverdie",,ncs
+PSYCHOPATHIC,ANGELPLAYA,NCS usage policy,https://ncs.io/usage-policy,02:29,NCS,https://ncs.io/psychopathic,,,146,"phonk, dark","Song: ANGELPLAYA - PSYCHOPATHIC [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/psychopathic",,ncs
+PULL UP,ANGELPLAYA,NCS usage policy,https://ncs.io/usage-policy,02:03,NCS,https://ncs.io/pullup,,,146,"phonk, angry","Song: ANGELPLAYA - PULL UP [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/pullup",,ncs
+FAVHELLA (feat. Mc Guidanny),"ANGELPLAYA, T-Mass, Mc Guidanny",NCS usage policy,https://ncs.io/usage-policy,01:56,NCS,https://ncs.io/favhella,,,132,"brazilian phonk, angry","Song: ANGELPLAYA, T-Mass, Mc Guidanny - FAVHELLA (feat. Mc Guidanny) [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/favhella",,ncs
+The Redeemer,"ANIZYZ, BVSSL7ON",NCS usage policy,https://ncs.io/usage-policy,01:33,NCS,https://ncs.io/theredeemer,,,150,"brazilian phonk, dark","Song: ANIZYZ, BVSSL7ON - The Redeemer [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/theredeemer",,ncs
+From The Top,Ariis,NCS usage policy,https://ncs.io/usage-policy,02:58,NCS,https://ncs.io/fromthetop,,,135,"phonk, elegant","Song: Ariis - From The Top [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/fromthetop",,ncs
+Enemies,"ATSMXN, XTOM",NCS usage policy,https://ncs.io/usage-policy,01:54,NCS,https://ncs.io/enemies,,,126,"phonk, angry","Song: ATSMXN, XTOM - Enemies [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/enemies",,ncs
+The Raven,"ATSMXN, XTOM",NCS usage policy,https://ncs.io/usage-policy,01:56,NCS,https://ncs.io/theraven,,,119,"phonk, heavy","Song: ATSMXN, XTOM - The Raven [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/theraven",,ncs
+MONTAGEM FAVELA,"CHASHKAKEFIRA, HRXSTAL (agent manager)",NCS usage policy,https://ncs.io/usage-policy,01:34,NCS,https://ncs.io/montagemfavela,,,127,"brazilian phonk, restless","Song: CHASHKAKEFIRA, HRXSTAL (agent manager) - MONTAGEM FAVELA [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/montagemfavela",,ncs
+LA VIDA!,"CryJaxx, MVRPHiN, Lucy Malfroy",NCS usage policy,https://ncs.io/usage-policy,01:14,NCS,https://ncs.io/lavida,,,130,"phonk, happy","Song: CryJaxx, MVRPHiN, Lucy Malfroy - LA VIDA! [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/lavida",,ncs
+COM BOTA,"crysstales, cape",NCS usage policy,https://ncs.io/usage-policy,01:26,NCS,https://ncs.io/combota,,,115,"brazilian phonk, happy","Song: crysstales, cape - COM BOTA [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/combota",,ncs
+TAKE THE SKY,"crysstales, DJ YHR, HRXSTAL",NCS usage policy,https://ncs.io/usage-policy,01:33,NCS,https://ncs.io/takethesky,,,140,"brazilian phonk, heavy","Song: crysstales, DJ YHR, HRXSTAL - TAKE THE SKY [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/takethesky",,ncs
+fade,dashie,NCS usage policy,https://ncs.io/usage-policy,02:27,NCS,https://ncs.io/dashie_fade,,,129,"brazilian phonk, dreamy","Song: dashie - fade [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/dashie_fade",,ncs
+INDUSTRY KISS,"DIPIENS, HRXSTAL",NCS usage policy,https://ncs.io/usage-policy,01:33,NCS,https://ncs.io/industrykiss,,,154,"brazilian phonk, dark","Song: DIPIENS, HRXSTAL - INDUSTRY KISS [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/industrykiss",,ncs
+EXECUTIONER,DJ FKU,NCS usage policy,https://ncs.io/usage-policy,01:30,NCS,https://ncs.io/executioner,,,120,"phonk, dark","Song: DJ FKU - EXECUTIONER [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/executioner",,ncs
+Fearless Funk,"DR MØB, Chris Linton",NCS usage policy,https://ncs.io/usage-policy,02:19,NCS,https://ncs.io/fearlessfunk,,,130,"brazilian phonk, dark","Song: DR MØB, Chris Linton - Fearless Funk [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/fearlessfunk",,ncs
+BANE,Emin Nilsen,NCS usage policy,https://ncs.io/usage-policy,02:01,NCS,https://ncs.io/bane,,,139,"brazilian phonk, dreamy","Song: Emin Nilsen - BANE [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/bane",,ncs
+Vida Nova,Emin Nilsen,NCS usage policy,https://ncs.io/usage-policy,01:57,NCS,https://ncs.io/vidanova,,,153,"brazilian phonk, dark","Song: Emin Nilsen - Vida Nova [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/vidanova",,ncs
+BANDIDO FUNK,"Emin Nilsen, Kamran747",NCS usage policy,https://ncs.io/usage-policy,02:06,NCS,https://ncs.io/bandidofunk,,,131,"brazilian phonk, chasing","Song: Emin Nilsen, Kamran747 - BANDIDO FUNK [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/bandidofunk",,ncs
+uWu BURST,"FLAYA PLAYA, Maikubi, Nomeli",NCS usage policy,https://ncs.io/usage-policy,01:53,NCS,https://ncs.io/uwuburst,,,123,"phonk, happy","Song: FLAYA PLAYA, Maikubi, Nomeli - uWu BURST [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/uwuburst",,ncs
+Rally Up!,"Grioten, XI$OW",NCS usage policy,https://ncs.io/usage-policy,01:34,NCS,https://ncs.io/rallyup,,,131,"brazilian phonk, chasing","Song: Grioten, XI$OW - Rally Up! [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/rallyup",,ncs
+MONTAGEM INDIA,GxL,NCS usage policy,https://ncs.io/usage-policy,01:43,NCS,https://ncs.io/montagemindia,,,130,"phonk, angry","Song: GxL - MONTAGEM INDIA [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/montagemindia",,ncs
+Intranet Crush,"hiræth, Willix",NCS usage policy,https://ncs.io/usage-policy,02:16,NCS,https://ncs.io/intranetcrush,,,135,"brazilian phonk, heavy","Song: hiræth, Willix - Intranet Crush [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/intranetcrush",,ncs
+Kapoeira Phonk,"HXDES, DYNAMIS",NCS usage policy,https://ncs.io/usage-policy,01:33,NCS,https://ncs.io/kapoeiraphonk,,,130,"brazilian phonk, angry","Song: HXDES, DYNAMIS - Kapoeira Phonk [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/kapoeiraphonk",,ncs
+Lock n' Load,HXI,NCS usage policy,https://ncs.io/usage-policy,01:49,NCS,https://ncs.io/locknload,,,131,"phonk, angry","Song: HXI - Lock n' Load [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/locknload",,ncs
+Round Around,"HXI, Nateki",NCS usage policy,https://ncs.io/usage-policy,02:55,NCS,https://ncs.io/roundaround,,,122,"phonk, dreamy","Song: HXI, Nateki - Round Around [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/roundaround",,ncs
+Escape (Juan Dileju & Sam Ourt VIP Mix),"Juan Dileju, Sam Ourt, AKIAL, Srikar",NCS usage policy,https://ncs.io/usage-policy,02:17,NCS,https://ncs.io/escape_vip,,,120,"phonk, dark","Song: Juan Dileju, Sam Ourt, AKIAL, Srikar - Escape (Juan Dileju & Sam Ourt VIP Mix) [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/escape_vip",,ncs
+Royalty Funk,"LXNGVX, Maestro Chives",NCS usage policy,https://ncs.io/usage-policy,02:57,NCS,https://ncs.io/royaltyfunk,,,160,"brazilian phonk, mysterious","Song: LXNGVX, Maestro Chives - Royalty Funk [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/royaltyfunk",,ncs
+Mortals (Funk Remix),"LXNGVX, Warriyo, Laura Brehm",NCS usage policy,https://ncs.io/usage-policy,02:26,NCS,https://ncs.io/mortalsfunk,,,115,"brazilian phonk, dreamy","Song: LXNGVX, Warriyo, Laura Brehm - Mortals (Funk Remix) [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/mortalsfunk",,ncs
+X2,MUPP,NCS usage policy,https://ncs.io/usage-policy,01:58,NCS,https://ncs.io/muppx2,,,130,"brazilian phonk, dreamy","Song: MUPP - X2 [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/muppx2",,ncs
+AYUDA,MXRCVRY,NCS usage policy,https://ncs.io/usage-policy,01:50,NCS,https://ncs.io/ayuda,,,150,"brazilian phonk, glamorous","Song: MXRCVRY - AYUDA [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/ayuda",,ncs
+FAVELA,"MXZI, DENO",NCS usage policy,https://ncs.io/usage-policy,02:19,NCS,https://ncs.io/favela,,,130,"brazilian phonk, eccentric","Song: MXZI, DENO - FAVELA [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/favela",,ncs
+Montagem Toma,"MXZI, SK3TCH01, X972",NCS usage policy,https://ncs.io/usage-policy,02:03,NCS,https://ncs.io/montagemtoma,,,130,"brazilian phonk, restless","Song: MXZI, SK3TCH01, X972 - Montagem Toma [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/montagemtoma",,ncs
+For You,"NECROLX, SYNTHEZAAR",NCS usage policy,https://ncs.io/usage-policy,03:03,NCS,https://ncs.io/ns_foryou,,,131,"phonk, chasing","Song: NECROLX, SYNTHEZAAR - For You [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/ns_foryou",,ncs
+DANÇA DO VERÃO,"NXGHT!, SH3RWIN, Scythermane",NCS usage policy,https://ncs.io/usage-policy,01:13,NCS,https://ncs.io/ddv,,,136,"phonk, restless","Song: NXGHT!, SH3RWIN, Scythermane - DANÇA DO VERÃO [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/ddv",,ncs
+Keep You,Rameses B,NCS usage policy,https://ncs.io/usage-policy,02:42,NCS,https://ncs.io/rb_keepyou,,,87,"phonk, dreamy","Song: Rameses B - Keep You [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/rb_keepyou",,ncs
+OFFLINE,"Rameses B, eerie",NCS usage policy,https://ncs.io/usage-policy,02:39,NCS,https://ncs.io/offline,,,126,"phonk, chasing","Song: Rameses B, eerie - OFFLINE [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/offline",,ncs
+Never Knew Me,"Rameses B, Veela",NCS usage policy,https://ncs.io/usage-policy,03:33,NCS,https://ncs.io/nkm,,,96,"phonk, dark","Song: Rameses B, Veela - Never Knew Me [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/nkm",,ncs
+Faster,Razihel,NCS usage policy,https://ncs.io/usage-policy,02:07,NCS,https://ncs.io/faster,,,123,"phonk, heavy","Song: Razihel - Faster [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/faster",,ncs
+CONNECTION,Rxm リム,NCS usage policy,https://ncs.io/usage-policy,01:49,NCS,https://ncs.io/connection,,,121,"phonk, mysterious","Song: Rxm リム - CONNECTION [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/connection",,ncs
+LOOK AT ME!,Rxm リム,NCS usage policy,https://ncs.io/usage-policy,03:02,NCS,https://ncs.io/lookatme,,,121,"phonk, angry","Song: Rxm リム - LOOK AT ME! [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/lookatme",,ncs
+Vem Lenta!,"Sayfalse, KPHK, Eluvo",NCS usage policy,https://ncs.io/usage-policy,01:14,NCS,https://ncs.io/vemlenta,,,130,"brazilian phonk, restless","Song: Sayfalse, KPHK, Eluvo - Vem Lenta! [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/vemlenta",,ncs
+la playa,"SK3TCH01, X972",NCS usage policy,https://ncs.io/usage-policy,01:13,NCS,https://ncs.io/laplaya,,,130,"brazilian phonk, eccentric","Song: SK3TCH01, X972 - la playa [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/laplaya",,ncs
+Sold Dreams,"Slowboy, Rizó, NØCTRIS",NCS usage policy,https://ncs.io/usage-policy,01:32,NCS,https://ncs.io/solddreams,,,128,"phonk, dark","Song: Slowboy, Rizó, NØCTRIS - Sold Dreams [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/solddreams",,ncs
+Curse,Strybo,NCS usage policy,https://ncs.io/usage-policy,01:30,NCS,https://ncs.io/curse,,,130,"phonk, mysterious","Song: Strybo - Curse [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/curse",,ncs
+Feel Good Funk,"Syn Cole, Nakama",NCS usage policy,https://ncs.io/usage-policy,01:37,NCS,https://ncs.io/feelgoodfunk,,,124,"brazilian phonk, quirky","Song: Syn Cole, Nakama - Feel Good Funk [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/feelgoodfunk",,ncs
+AIWA,THIRST,NCS usage policy,https://ncs.io/usage-policy,01:45,NCS,https://ncs.io/aiwa,,,105,"phonk, eccentric","Song: THIRST - AIWA [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/aiwa",,ncs
+fellshortofhell,THIRST,NCS usage policy,https://ncs.io/usage-policy,02:49,NCS,https://ncs.io/fellshortofhell,,,153,"phonk, dark","Song: THIRST - fellshortofhell [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/fellshortofhell",,ncs
+BUSSIN',TWISTED,NCS usage policy,https://ncs.io/usage-policy,01:27,NCS,https://ncs.io/bussin,,,131,"brazilian phonk, dark","Song: TWISTED - BUSSIN' [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/bussin",,ncs
+Dangerous,"VOLT VISION, Beneath My Shade",NCS usage policy,https://ncs.io/usage-policy,02:02,NCS,https://ncs.io/vv_dangerous,,,134,"phonk, angry","Song: VOLT VISION, Beneath My Shade - Dangerous [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/vv_dangerous",,ncs
+Hide Your Heart,"VOLT VISION, BRIGHTDVWN",NCS usage policy,https://ncs.io/usage-policy,02:44,NCS,https://ncs.io/hideyourheart,,,130,"phonk, dark","Song: VOLT VISION, BRIGHTDVWN - Hide Your Heart [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/hideyourheart",,ncs
+Blade Fury,"VØJ, ATSMXN",NCS usage policy,https://ncs.io/usage-policy,02:00,NCS,https://ncs.io/bladefury,,,120,"phonk, angry","Song: VØJ, ATSMXN - Blade Fury [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/bladefury",,ncs
+BUSSIN' (xxephyrr remix),"xxephyrr, TWISTED",NCS usage policy,https://ncs.io/usage-policy,01:39,NCS,https://ncs.io/bussinxxephyrrremixremix,,,130,"brazilian phonk, heavy","Song: xxephyrr, TWISTED - BUSSIN' (xxephyrr remix) [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/bussinxxephyrrremixremix",,ncs
+Sky Verse,"Yarimov, Luuna, Lieless",NCS usage policy,https://ncs.io/usage-policy,01:42,NCS,https://ncs.io/skyverse,,,116,"brazilian phonk, dark","Song: Yarimov, Luuna, Lieless - Sky Verse [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/skyverse",,ncs
+Bad Habit (feat. Zaug) - Phonk Version,"Zaug, Jéja",NCS usage policy,https://ncs.io/usage-policy,01:39,NCS,https://ncs.io/badhabit-phonk,,,145,"phonk, dark","Song: Zaug, Jéja - Bad Habit (feat. Zaug) - Phonk Version [NCS Release]
+Music provided by NoCopyrightSounds
+Free Download/Stream: https://ncs.io/badhabit-phonk",,ncs
+Adrenaline Drive,Aylex,Free To Use licence,https://freetouse.com/license,,Free To Use,https://freetouse.com/music/aylex/adrenaline-drive,,,,,"Music from Free To Use
+Source: https://freetouse.com/music
+Adrenaline Drive by Aylex",,ftu
+Back To Life,Aylex,Free To Use licence,https://freetouse.com/license,,Free To Use,https://freetouse.com/music/aylex/back-to-life,,,,,"Music from Free To Use
+Source: https://freetouse.com/music
+Back To Life by Aylex",,ftu
+Freaky,Aylex,Free To Use licence,https://freetouse.com/license,,Free To Use,https://freetouse.com/music/aylex/freaky,,,,,"Music from Free To Use
+Source: https://freetouse.com/music
+Freaky by Aylex",,ftu
+I Can Fly,Aylex,Free To Use licence,https://freetouse.com/license,,Free To Use,https://freetouse.com/music/aylex/i-can-fly,,,,,"Music from Free To Use
+Source: https://freetouse.com/music
+I Can Fly by Aylex",,ftu
+LOUD,Aylex,Free To Use licence,https://freetouse.com/license,,Free To Use,https://freetouse.com/music/aylex/loud,,,,,"Music from Free To Use
+Source: https://freetouse.com/music
+LOUD by Aylex",,ftu
+Off Road,Aylex,Free To Use licence,https://freetouse.com/license,,Free To Use,https://freetouse.com/music/aylex/off-road,,,,,"Music from Free To Use
+Source: https://freetouse.com/music
+Off Road by Aylex",,ftu
+This Is Phonk,Aylex,Free To Use licence,https://freetouse.com/license,,Free To Use,https://freetouse.com/music/aylex/this-is-phonk,,,,,"Music from Free To Use
+Source: https://freetouse.com/music
+This Is Phonk by Aylex",,ftu
+Move To,Unheard,Free To Use licence,https://freetouse.com/license,,Free To Use,https://freetouse.com/music/unheard/move-to,,,,,"Music from Free To Use
+Source: https://freetouse.com/music
+Move To by Unheard",,ftu
+Drifting,VTEMO,Free To Use licence,https://freetouse.com/license,,Free To Use,https://freetouse.com/music/vtemo/drifting,,,,,"Music from Free To Use
+Source: https://freetouse.com/music
+Drifting by VTEMO",,ftu
+Passed Away,VTEMO,Free To Use licence,https://freetouse.com/license,,Free To Use,https://freetouse.com/music/vtemo/passed-away,,,,,"Music from Free To Use
+Source: https://freetouse.com/music
+Passed Away by VTEMO",,ftu
+Take That,VTEMO,Free To Use licence,https://freetouse.com/license,,Free To Use,https://freetouse.com/music/vtemo/take-that,,,,,"Music from Free To Use
+Source: https://freetouse.com/music
+Take That by VTEMO",,ftu
+Aura Power,Walen,Free To Use licence,https://freetouse.com/license,,Free To Use,https://freetouse.com/music/walen/aura-power,,,,,"Music from Free To Use
+Source: https://freetouse.com/music
+Aura Power by Walen",,ftu
+Brazilian Hype,Walen,Free To Use licence,https://freetouse.com/license,,Free To Use,https://freetouse.com/music/walen/brazilian-hype,,,,,"Music from Free To Use
+Source: https://freetouse.com/music
+Brazilian Hype by Walen",,ftu
+HEADPHONK,Walen,Free To Use licence,https://freetouse.com/license,,Free To Use,https://freetouse.com/music/walen/headphonk,,,,,"Music from Free To Use
+Source: https://freetouse.com/music
+HEADPHONK by Walen",,ftu
